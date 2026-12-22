@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Team-details</title>
+
+        <!-- Bootstrap -->
+        <link rel="stylesheet" href="assets/css/style.css"/>
+        <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="assets/css/all.min.css">
+    </head>
+
+    <body>
+<!-- =========================================
+    DENTACARE HEADER SECTION
+========================================= -->
+        <!-- =========================================
+    DENTACARE HEADER WITH MOBILE TOGGLE
+========================================= -->
+        <header class="gt-header">
+            <div class="container-fluid px-4 px-lg-5">
+                <div class="row align-items-center justify-content-between">
+                    <!-- Logo -->
+                    <div class="col-lg-2 col-md-3 col-6">
+                        <div class="gt-logo">
+                            <a href="index.html"> <img src="assets/img/logo-new.png" alt="Logo" width="100%"> </a>
+                        </div>
+                    </div>
+                    <!-- ================= DESKTOP NAVIGATION ================= -->
+                    <div class="col-lg-6 d-none d-lg-block">
+                        <nav class="gt-nav">
+                            <a href="index.html">Home</a>
+                            <a href="about.html">About</a>
+                            <!-- SERVICES DROPDOWN -->
+                            <div class="gl-dropdown">
+                                <a href="services.html" class="gt-dropdown-toggle">
+                                    Services <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="service-detail.html">General Dentistry</a>
+                                    <a href="service-detail.html">Cosmetic Dentistry</a>
+                                    <a href="service-detail.html">Teeth Whitening</a>
+                                    <a href="service-detail.html">Dental Implants</a>
+                                    <a href="service-detail.html">Orthodontics</a>
+                                    <a href="service-detail.html">Pediatric Dentistry</a>
+                                    <a href="service-detail.html">Emergency Dental Care</a>
+                                    <a href="service-detail.html">Oral Surgery</a>
+                                </div>
+                            </div>
+                            <!-- OUR TEAM DROPDOWN -->
+                            <div class="gl-dropdown">
+                                <a href="our-team.html"  class="active" class="gl-dropdown-toggle">
+                                    Our Team <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="team-details.html">Team Details </a>
+                                </div>
+                            </div>
+                            <a href="pricing.html">Pricing</a>
+                
+                            <div class="gl-dropdown">
+                                <a href="blog.html" class="gl-dropdown-toggle">
+                                    Blog <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="blog-details.html">Blog Details</a>
+                                </div>
+                            </div>
+                            <a href="contact.html">Contact</a>
+                        </nav>
+                    </div>
+                    <!-- ================= RIGHT ACTIONS ================= -->
+                    <div class="col-lg-4 col-md-9 col-6 d-flex align-items-center justify-content-end gap-3">
+                        <!-- contact Button -->
+                        <div class="gl-header-btn-wrap d-none d-md-block">
+                            <a href="booking.html" class="gl-call-btn">
+                              <i class="fa-solid fa-phone"></i>  +1 123 456 789
+                            </a>
+                        </div>
+                        <!-- Appointment Button -->
+                        <div class="gl-header-btn-wrap d-none d-md-block">
+                            <a href="booking.html" class="gl-appointment-btn">
+                                Book Appointment <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                        <!-- Mobile Toggle -->
+                        <button
+                            class="gl-mobile-toggler d-lg-none"
+                            type="button"
+                            data-bs-toggle="offcanvas"
+                            data-bs-target="#glMobileMenu"
+                            aria-controls="glMobileMenu"
+                            aria-label="Toggle navigation"
+                        >
+                            <span></span> <span></span> <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+<!-- ========================================================= -->
+<!-- ================= MOBILE OFFCANVAS MENU ================= -->
+<!-- ========================================================= -->
+        <div class="offcanvas offcanvas-end gl-mobile-menu"
+            tabindex="-1"
+            id="glMobileMenu"
+            aria-labelledby="glMobileMenuLabel">
+            <!-- Mobile Menu Header -->
+            <div class="offcanvas-header">
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <!-- Mobile Menu Body -->
+            <div class="offcanvas-body">
+                <nav class="gl-mobile-nav">
+                    <a href="index.html" class="active"> Home </a>
+                    <a href="about.html"> About </a>
+                    <!-- ================= MOBILE SERVICES ================= -->
+                    <div class="gl-mobile-dropdown">
+                        <a href="services.html" class="gl-mobile-dropdown-toggle">
+                            Services <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="service-detail.html">Hair Cut & Styling</a>
+                            <a href="service-detail.html">Hair Coloring</a>
+                            <a href="service-detail.html">Men's Grooming</a>
+                            <a href="service-detail.html">Facial & Skincare</a>
+                            <a href="service-detail.html">Nail Care</a>
+                            <a href="service-detail.html">Beard Care</a>
+                            <a href="service-detail.html">Spa & Massage</a>
+                            <a href="service-detail.html">Bridal Makeup</a>
+                        </div>
+                    </div>
+                    <!-- ================= MOBILE OUR TEAM ================= -->
+                    <div class="gl-mobile-dropdown">
+                        <a href="our-team.html" class="gl-mobile-dropdown-toggle">
+                            Our Team <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="team-details.html">Team Details</a>
+                        </div>
+                    </div>
+                    <a href="pricing.html"> Pricing </a>
+                    <div class="gl-mobile-dropdown">
+                        <a href="blog.html" class="gl-mobile-dropdown-toggle">
+                            Blog <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="blog-details.html">Blog Details</a>
+                        </div>
+                    </div>
+                    <a href="contact.html"> Contact </a>
+                </nav>
+                <!-- Mobile Appointment -->
+                <div class="gl-mobile-appointment">
+                    <a href="booking.html" class="gl-appointment-btn">
+                        Book Appointment <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+<!-- =========================================
+    DENTACARE HERO SECTION
+========================================= -->
+       <section class="team-details-hero-section">
+           <div class="container">
+               <div class="row">
+                   <div class="col-lg-5">
+                       <div class="tm-small-text">
+                           <span class="sd-ps-target"> Home > Our Team > Dr. Sarah Mitchell</span>
+                           <div class="team-details-img">
+                               <img src="assets/img/team-details.png" alt="team-details">
+                           </div>
+                       </div>
+                   </div>
+                   <div class="col-lg-7 main-details">
+                    <div class="row">
+                        <div class="col-lg-7">
+                        <div class="tm-gl-si">
+                           <div class="mode-off">
+                               <span class="tm-gl-draw">
+                                   Cosmetic Dentist
+                               </span>
+                               <h4 class="tm-text">Dr. Sarah Mitchell</h4>
+                               <span class="site-show">BDS, MDS – Cosmetic Dentistry</span>
+                               <p class="creating-beautiful">Creating beautiful, healthy smiles with advanced cosmetic and restorative dental care.</p>
+                               <div class="dentist-socials-details">
+                                    <a href="#" aria-label="Facebook">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" aria-label="X">
+                                        <i class="fa-brands fa-x-twitter"></i>
+                                    </a>
+                                    <a href="#" aria-label="LinkedIn">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" aria-label="Instagram">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                </div>
+                           </div>
+                       </div>
+                   </div>
+                   <div class="col-lg-5">
+                    <div class="try">
+                        <div class="icons-details">
+                            <div class="done">
+                                <div class="ic"><i class="fa-regular fa-calendar-days"></i></div>
+                                <h4 class="icons-tx">Book an Appointment</h4>
+                            </div>
+                            <div class="icons-p">
+                                <p class="pre">Consult with Dr. Sarah Mitchell for personalized dental care.</p>
+                            </div>
+                        </div>
+                        <div class="book-ap">
+                            <a href="booking.html">Book Now<i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="fanso">
+                        <div class="fanso-main">
+                            <div class="fs-idt">
+                                <div class="solty"><i class="fa-solid fa-phone"></i></div>
+                                <div class="icons-p">
+                                <p class="iso-tx">Have Questions? <br>Call us at</p>
+                                <h4 class="nonse"> +1 234 567 890</h4>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                   </div>
+                        </div>
+                        <div class="row">
+                            <div class="icons-more">
+                                <div class="ic-dt">
+                                <div class="Details-icons">
+                                    <i class="fa-regular fa-user"></i>
+                                </div>
+                                <div class="Details-text">
+                                    <h4 class="tx-dt">10+</h4>
+                                    <p class="p-dt">Years Experience</p>
+                                </div>
+                            </div>
+                            <div class="ic-dt">
+                                <div class="Details-icons">
+                                    <i class="fa-regular fa-face-smile"></i>
+                                </div>
+                                <div class="Details-text">
+                                    <h4 class="tx-dt">2500+</h4>
+                                    <p class="p-dt">Happy Patients</p>
+                                </div>
+                            </div>
+                            <div class="ic-dt">
+                                <div class="Details-icons">
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                                <div class="Details-text">
+                                    <h4 class="tx-dt">98%</h4>
+                                    <p class="p-dt"> Patient Satisfaction</p>
+                                </div>
+                            </div>
+                            <div class="ic-dt">
+                                <div class="Details-icons">
+                                    <i class="fa-regular fa-calendar-check"></i>
+                                </div>
+                                <div class="Details-text">
+                                    <h4 class="tx-dt">Certified </h4>
+                                    <p class="p-dt">Cosmetic Specialist</p>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+               </div>
+           </div>
+       </section>
+
+
+       <section class="team-details-about">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="team-about">
+                            <h4 class="team-tx">About Dr. Sarah Mitchell</h4>
+                            <p class="team-x">Dr. Sarah Mitchell is a highly skilled and compassionate cosmetic dentist with over 10 years of experience in creating natural-looking, confident smiles. She is passionate about helping patients achieve their ideal smile through advanced and minimally invasive treatments.</p>
+
+                            <p class="team-x">Her approach combines clinical expertise with a gentle touch, ensuring every patient feels comfortable, informed, and confident throughout their dental journey.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="team-ds-tox">
+                            <h4 class="try-tx">Specializations</h4>
+                            <div  class="Links">
+                            <div class="htys">
+                            <div class="style-tryal">
+                                <div class="style-icon">
+                                    <i class="fa-solid fa-gem"></i>
+                                </div>
+                                <div class="style-tx">
+                                    <p>Teeth Whitening</p>
+                                </div>
+                            </div>
+                            <div class="style-tryal">
+                                <div class="style-icon">
+                                    <i class="fa-solid fa-tooth"></i>
+                                </div>
+                                <div class="style-tx">
+                                    <p>Restorative Dentistry</p>
+                                </div>
+                            </div>
+                            <div class="style-tryal">
+                                <div class="style-icon">
+                                    <i class="fa-regular fa-circle-user"></i>
+                                </div>
+                                <div class="style-tx">
+                                    <p>Smile Makeovers</p>
+                                </div>
+                            </div>
+                            <div class="style-tryal">
+                                <div class="style-icon">
+                                    <i class="fa-regular fa-thumbs-up"></i>
+                                </div>
+                                <div class="style-tx">
+                                    <p>Dental Implants</p>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="htys">
+                            <div class="style-tryal">
+                                <div class="style-icon">
+                                   <i class="fa-regular fa-face-smile"></i>
+                                </div>
+                                <div class="style-tx">
+                                    <p>Dental Veneers</p>
+                                </div>
+                            </div>
+                            <div class="style-tryal">
+                                <div class="style-icon">
+                                    <i class="fa-brands fa-reddit"></i>
+                                </div>
+                                <div class="style-tx">
+                                    <p>Laser Dentistry</p>
+                                </div>
+                            </div>
+                            <div class="style-tryal">
+                                <div class="style-icon">
+                                    <i class="fa-regular fa-calendar-days"></i>
+                                </div>
+                                <div class="style-tx">
+                                    <p>Cosmetic Bonding</p>
+                                </div>
+                            </div>
+                            <div class="style-tryal">
+                                <div class="style-icon">
+                                    <i class="fa-regular fa-pen-to-square"></i>
+                                </div>
+                                <div class="style-tx">
+                                    <p>Preventive Care</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+            </div> 
+       </section>
+
+
+
+       <section class="education-section">
+           <div class="container">
+               <div class="row">
+                   <div class="col-md-6">
+                       <div class="edu-ss">
+                           <div class="edu-st">
+                               <h4 class="edu-tx">Education & Qualifications</h4>
+                           </div>
+                           <div class="sr-not">
+                           <div class="edu-skt">
+                               <div class="link-edu">
+                                   <i class="fa-solid fa-gem"></i>
+                               </div>
+                               <div class="edu-str">
+                                   <h4 class="edts">MDS in Cosmetic Dentistry</h4>
+                                   <p class="edu-p">New York University, USA</p>
+                               </div>
+                           </div>
+                           <div class="edu-skt">
+                               <div class="link-edu">
+                                   <i class="fa-brands fa-github"></i>
+                               </div>
+                               <div class="edu-str">
+                                   <h4 class="edts">BDS – Bachelor of Dental Surgery</h4>
+                                   <p class="edu-p">University of California, USA</p>
+                               </div>
+                           </div>
+                           <div class="edu-skt">
+                               <div class="link-edu">
+                                   <i class="fa-solid fa-web-awesome"></i>
+                               </div>
+                               <div class="edu-str">
+                                   <h4 class="edts">Advanced Certification in Cosmetic Dentistry</h4>
+                                   <p class="edu-p">American Academy of Cosmetic Dentistry (AACD)</p>
+                               </div>
+                           </div>
+                           <div class="edu-skt">
+                               <div class="link-edu">
+                                   <i class="fa-solid fa-shield-halved"></i>
+                               </div>
+                               <div class="edu-str">
+                                   <h4 class="edts">Member</h4>
+                                   <p class="edu-p">American Dental Association (ADA)</p>
+                               </div>
+                           </div>
+                       </div>
+                       </div>
+                   </div>
+                   <div class="col-md-6">
+                       <div class="edu-ss">
+                           <div class="edu-st">
+                               <h4 class="edu-tx">Experience & Career Journey</h4>
+                           </div>
+                           <div class="sr-not">
+                           <div class="edid-skt">
+                               <div class="skt-ad-edu">
+                                   <i class="fa-solid fa-circle"></i>
+                               </div>
+                               <div class="link-edu">
+                                   <p class="hx-yt">2020 – Present</p>
+                               </div>
+                               <div class="edu-str">
+                                   <h4 class="edts">Senior Cosmetic Dentist</h4>
+                                   <p class="edu-p">DentaCare Dental Clinic, New York</p>
+                               </div>
+                           </div>
+                           <div class="edid-skt">
+                               <div class="skt-ad-edu">
+                                   <i class="fa-solid fa-circle"></i>
+                               </div>
+                               <div class="link-edu">
+                                   <p class="hx-yt">2016 – 2020</p>
+                               </div>
+                               <div class="edu-str">
+                                   <h4 class="edts">Cosmetic Dentist</h4>
+                                   <p class="edu-p">SmileCare Dental Center, California</p>
+                               </div>
+                           </div>
+                           <div class="edid-skt">
+                               <div class="skt-ad-edu">
+                                   <i class="fa-solid fa-circle"></i>
+                               </div>
+                               <div class="link-edu">
+                                   <p class="hx-yt">2013 – 2016</p>
+                               </div>
+                               <div class="edu-str">
+                                   <h4 class="edts">Associate Dentist</h4>
+                                   <p class="edu-p">Bright Smile Clinic, Texas</p>
+                               </div>
+                           </div>
+                           <div class="edid-skt">
+                               <div class="skt-ad-edu">
+                                   <i class="fa-solid fa-circle"></i>
+                               </div>
+                               <div class="link-edu">
+                                   <p class="hx-yt">2011 – 2013</p>
+                               </div>
+                               <div class="edu-str">
+                                   <h4 class="edts">Dental Intern</h4>
+                                   <p class="edu-p">City General Hospital, USA</p>
+                               </div>
+                           </div>
+                           
+                       </div>
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </section>
+
+
+       <section class="page-review">
+           <div class="container">
+               <div class="row">
+                   <div class="col">
+                       <div class="heading">
+                           <h4 class="head-tx">Related Team Members</h4>
+                       </div>
+                   </div>
+               </div>
+               <div class="row">
+                   <div class="col-lg-3">
+                       <div class="member-review">
+                           <div class="dentist-cards">
+                            <div class="dentist-image">
+                                <img src="assets/img/dentist-1.png" alt="dentist">
+                            </div>
+
+                            <div class="dentist-info">
+                                <h3 class="dentist-name">Dr. James Wilson</h3>
+                                <p class="dentist-role">Dental Surgeon</p>
+                                <div class="dentist-socials-site">
+                                    <a href="#" aria-label="Facebook">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" aria-label="X">
+                                        <i class="fa-brands fa-x-twitter"></i>
+                                    </a>
+                                    <a href="#" aria-label="LinkedIn">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" aria-label="Instagram">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                </div>
+                                <div class="learn-more">
+                                    <a href="#">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                       </div>
+                   </div>
+                   <div class="col-lg-3">
+                       <div class="member-review">
+                           <div class="dentist-cards">
+                            <div class="dentist-image">
+                                <img src="assets/img/dentist-2.png" alt="dentist">
+                            </div>
+
+                            <div class="dentist-info">
+                                <h3 class="dentist-name">Dr. Sarah Mitchell</h3>
+                                <p class="dentist-role">Cosmetic Dentist</p>
+                                <div class="dentist-socials-site">
+                                    <a href="#" aria-label="Facebook">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" aria-label="X">
+                                        <i class="fa-brands fa-x-twitter"></i>
+                                    </a>
+                                    <a href="#" aria-label="LinkedIn">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" aria-label="Instagram">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                </div>
+                                <div class="learn-more">
+                                    <a href="#">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                       </div>
+                   </div>
+                   <div class="col-lg-3">
+                       <div class="member-review">
+                           <div class="dentist-cards">
+                            <div class="dentist-image">
+                                <img src="assets/img/dentist-3.png" alt="dentist">
+                            </div>
+
+                            <div class="dentist-info">
+                                <h3 class="dentist-name">Dr. Robert Lee</h3>
+                                <p class="dentist-role">Orthodontist</p>
+                                <div class="dentist-socials-site">
+                                    <a href="#" aria-label="Facebook">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" aria-label="X">
+                                        <i class="fa-brands fa-x-twitter"></i>
+                                    </a>
+                                    <a href="#" aria-label="LinkedIn">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" aria-label="Instagram">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                </div>
+                                <div class="learn-more">
+                                    <a href="#">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                       </div>
+                   </div>
+                   <div class="col-lg-3">
+                       <div class="member-review">
+                           <div class="dentist-cards">
+                            <div class="dentist-image">
+                                <img src="assets/img/dentist-4.png" alt="dentist">
+                            </div>
+
+                            <div class="dentist-info">
+                                <h3 class="dentist-name">Dr. Emily Carter</h3>
+                                <p class="dentist-role">Pediatric Dentist</p>
+                                <div class="dentist-socials-site">
+                                    <a href="#" aria-label="Facebook">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" aria-label="X">
+                                        <i class="fa-brands fa-x-twitter"></i>
+                                    </a>
+                                    <a href="#" aria-label="LinkedIn">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" aria-label="Instagram">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                </div>
+                                <div class="learn-more">
+                                    <a href="#">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </section>
+<!-- =========================================
+    DENTACARE FOOTER SECTION
+========================================= -->
+        <footer class="gl-footer-section">
+            <div class="container-fluid px-4 px-lg-5">
+                <!-- Main Footer Grid Row -->
+                <div class="row g-5 justify-content-between pb-5 border-bottom border-secondary border-opacity-25">
+                    <!-- Column 1: Brand Info & Socials -->
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="gl-footer-col">
+                            <div class="gl-logo mb-3">
+                                <a href="#">
+                                    <img src="assets/img/logo-news.png" alt="logo-news" width="100%">
+                                </a>
+                            </div>
+                            <p class="gl-footer-desc">
+                                Your trusted partner for advanced dental care. We are committed to helping you achieve a healthy, beautiful smile for life.
+                            </p>
+                            <div class="gl-footer-socials">
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-facebook-f" style="color: white;"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-instagram" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-pinterest" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-youtube" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-linkedin-in" style="color: white"></i
+                                ></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Quick Links -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Quick Links</h4>
+                            <ul class="gl-footer-links">
+                                <li>
+                                    <a href="index.html"><span><i class="fa-solid fa-angle-right"></i></span> Home</a>
+                                </li>
+                                <li>
+                                    <a href="about.html"><span><i class="fa-solid fa-angle-right"></i></span> About Us</a>
+                                </li>
+                                <li>
+                                    <a href="services.html"><span><i class="fa-solid fa-angle-right"></i></span> Our Services</a>
+                                </li>
+                                <li>
+                                    <a href="our-team.html"><span><i class="fa-solid fa-angle-right"></i></span> Our Team</a>
+                                </li>
+                                <li>
+                                    <a href="blog.html"><span><i class="fa-solid fa-angle-right"></i></span> Blog</a>
+                                </li>
+                                <li>
+                                    <a href="contact.html"><span><i class="fa-solid fa-angle-right"></i></span> Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Our Services -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Our Services</h4>
+                            <ul class="gl-footer-links">
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> General Dentistry</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Cosmetic Dentistry</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Teeth Whitening</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Dental Implants</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Orthodontics</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Pediatric Dentistry</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Opening Hours -->
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Contact Us</h4>
+                            <ul class="gl-footer-contact">
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-location-dot" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>123 Dental Street,<br> New York, NY 10001, USA</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-phone" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>+1 234 567 890</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-envelope" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>info@dentacare.com</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-regular fa-alarm-clock" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span class="sp">Mon – Sat: 9:00 AM – 7:00 PM <br> Sunday: 10:00 AM – 5:00 PM</span>
+                                </li>
+                            </ul>    
+                        </div>
+                    </div>
+
+                    <!-- Column 5: Contact Us -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Subscribe Newsletter</h4>
+                            <p class="gl-footer-heading-test">Get dental tips and exclusive offers directly to your inbox.</p>
+                            <form class="sp-footer-news-form" onsubmit="event.preventDefault();">
+                                <input type="email" class="sp-foot-news-input" placeholder="Your email address">
+                                <a href="#"><button type="submit" class="sp-foot-news-btn"><i class="fa-solid fa-arrow-right"></i></button></a>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Copyright & Legal Links Row -->
+                <div class="row align-items-center justify-content-between pt-4 pb-2">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        <p class="gl-copyright-text mb-0">
+                            &copy; 2026 Glamora Salon &amp; Barber. All rights reserved.
+                        </p>
+                    </div>
+                    <div
+                        class="col-md-6 text-center text-md-end d-flex align-items-center justify-content-center justify-content-md-end gap-3 flex-wrap"
+                    >
+                        <div class="gl-legal-links">
+                            <a href="privacy-policy.html">Privacy Policy</a>
+                            <span>|</span>
+                            <a href="terms-&-conditions.html">Terms &amp; Conditions</a>
+                            <span>|</span>
+                            <a href="cookie-policy.html">Cookie Policy</a>
+                        </div>
+                        <!-- Scroll to Top Button -->
+                        <a href="#" class="gl-scroll-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+                            &uarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </body>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+</html>

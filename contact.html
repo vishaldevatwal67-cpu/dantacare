@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Contact</title>
+
+        <!-- Bootstrap -->
+        <link rel="stylesheet" href="assets/css/style.css"/>
+        <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="assets/css/all.min.css">
+    </head>
+
+    <body>
+<!-- =========================================
+    DENTACARE HEADER SECTION
+========================================= -->
+        <!-- =========================================
+    DENTACARE HEADER WITH MOBILE TOGGLE
+========================================= -->
+        <header class="gt-header">
+            <div class="container-fluid px-4 px-lg-5">
+                <div class="row align-items-center justify-content-between">
+                    <!-- Logo -->
+                    <div class="col-lg-2 col-md-3 col-6">
+                        <div class="gt-logo">
+                            <a href="index.html"> <img src="assets/img/logo-new.png" alt="Logo" width="100%"> </a>
+                        </div>
+                    </div>
+                    <!-- ================= DESKTOP NAVIGATION ================= -->
+                    <div class="col-lg-6 d-none d-lg-block">
+                        <nav class="gt-nav">
+                            <a href="index.html">Home</a>
+                            <a href="about.html">About</a>
+                            <!-- SERVICES DROPDOWN -->
+                            <div class="gl-dropdown">
+                                <a href="services.html" class="gt-dropdown-toggle">
+                                    Services <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="service-detail.html">General Dentistry</a>
+                                    <a href="service-detail.html">Cosmetic Dentistry</a>
+                                    <a href="service-detail.html">Teeth Whitening</a>
+                                    <a href="service-detail.html">Dental Implants</a>
+                                    <a href="service-detail.html">Orthodontics</a>
+                                    <a href="service-detail.html">Pediatric Dentistry</a>
+                                    <a href="service-detail.html">Emergency Dental Care</a>
+                                    <a href="service-detail.html">  Oral Surgery</a>
+                                </div>
+                            </div>
+                            <!-- OUR TEAM DROPDOWN -->
+                            <div class="gl-dropdown">
+                                <a href="our-team.html" class="gl-dropdown-toggle">
+                                    Our Team <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="team-details.html">Team Details </a>
+                                </div>
+                            </div>
+                            <a href="pricing.html">Pricing</a>
+                
+                            <div class="gl-dropdown">
+                                <a href="blog.html" class="gl-dropdown-toggle">
+                                    Blog <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="blog-details.html">Blog Details</a>
+                                </div>
+                            </div>
+                            <a href="contact.html" class="active">Contact</a>
+                        </nav>
+                    </div>
+                    <!-- ================= RIGHT ACTIONS ================= -->
+                    <div class="col-lg-4 col-md-9 col-6 d-flex align-items-center justify-content-end gap-3">
+                        <!-- contact Button -->
+                        <div class="gl-header-btn-wrap d-none d-md-block">
+                            <a href="booking.html" class="gl-call-btn">
+                              <i class="fa-solid fa-phone"></i>  +1 123 456 789
+                            </a>
+                        </div>
+                        <!-- Appointment Button -->
+                        <div class="gl-header-btn-wrap d-none d-md-block">
+                            <a href="booking.html" class="gl-appointment-btn">
+                                Book Appointment <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                        <!-- Mobile Toggle -->
+                        <button
+                            class="gl-mobile-toggler d-lg-none"
+                            type="button"
+                            data-bs-toggle="offcanvas"
+                            data-bs-target="#glMobileMenu"
+                            aria-controls="glMobileMenu"
+                            aria-label="Toggle navigation"
+                        >
+                            <span></span> <span></span> <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+<!-- ========================================================= -->
+<!-- ================= MOBILE OFFCANVAS MENU ================= -->
+<!-- ========================================================= -->
+        <div class="offcanvas offcanvas-end gl-mobile-menu"
+            tabindex="-1"
+            id="glMobileMenu"
+            aria-labelledby="glMobileMenuLabel">
+            <!-- Mobile Menu Header -->
+            <div class="offcanvas-header">
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <!-- Mobile Menu Body -->
+            <div class="offcanvas-body">
+                <nav class="gl-mobile-nav">
+                    <a href="index.html" class="active"> Home </a>
+                    <a href="about.html"> About </a>
+                    <!-- ================= MOBILE SERVICES ================= -->
+                    <div class="gl-mobile-dropdown">
+                        <a href="services.html" class="gl-mobile-dropdown-toggle">
+                            Services <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="service-detail.html">Hair Cut & Styling</a>
+                            <a href="service-detail.html">Hair Coloring</a>
+                            <a href="service-detail.html">Men's Grooming</a>
+                            <a href="service-detail.html">Facial & Skincare</a>
+                            <a href="service-detail.html">Nail Care</a>
+                            <a href="service-detail.html">Beard Care</a>
+                            <a href="service-detail.html">Spa & Massage</a>
+                            <a href="service-detail.html">Bridal Makeup</a>
+                        </div>
+                    </div>
+                    <!-- ================= MOBILE OUR TEAM ================= -->
+                    <div class="gl-mobile-dropdown">
+                        <a href="our-team.html" class="gl-mobile-dropdown-toggle">
+                            Our Team <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="team-details.html">Team Details</a>
+                        </div>
+                    </div>
+                    <a href="pricing.html"> Pricing </a>
+                    <div class="gl-mobile-dropdown">
+                        <a href="blog.html" class="gl-mobile-dropdown-toggle">
+                            Blog <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="blog-details.html">Blog Details</a>
+                        </div>
+                    </div>
+                    <a href="contact.html"> Contact </a>
+                </nav>
+                <!-- Mobile Appointment -->
+                <div class="gl-mobile-appointment">
+                    <a href="booking.html" class="gl-appointment-btn">
+                        Book Appointment <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+<!-- =========================================
+           DENTACARE HERO SECTION
+========================================= -->
+       <section class="contact-hero-section">
+           <div class="container">
+               <div class="row">
+                   <div class="col-lg-6">
+                       <div class="sd-small-text">
+                           <span class="sd-ps-target">Home › Contact Us</span>
+                           <h1 class="sd-bs-target">Get In Touch <br><span class="team-top">With DentaCare</span></h1>
+                           <p class="sd-ds-target">We’re here to help you with all your dental care needs. Feel free to reach out to us for appointments, questions, or any other information.</p>
+                       </div>
+                   </div>
+               </div>
+                   <div class="row cnt-dovlope">
+                      <div class="col-lg-3">
+                          <div class="cnt-tips">
+                              <div class="cnt-icon">
+                                  <i class="fa-solid fa-phone"></i>
+                              </div>
+                              <div class="cnt-tx">  
+                                  <h3 class="cnt-h3">Call Us</h3>
+                                  <h4 class="cnt-h4">+1 234 567 890</h4>
+                                  <span class="cnt-sp">Mon - Sat, 8AM - 6PM</span>
+                              </div>
+                          </div>
+                      </div> 
+                      <div class="col-lg-3">
+                          <div class="cnt-tips">
+                              <div class="cnt-icon">
+                                  <i class="fa-solid fa-envelope"></i>
+                              </div>
+                              <div class="cnt-tx">  
+                                  <h3 class="cnt-h3">Email Us</h3>
+                                  <h4 class="cnt-h4">info@dentacare.com</h4>
+                                  <span class="cnt-sp">reply within 24 hours</span>
+                              </div>
+                          </div>
+                      </div> 
+                      <div class="col-lg-3">
+                          <div class="cnt-tips">
+                              <div class="cnt-icon">
+                                  <i class="fa-solid fa-location-dot"></i>
+                              </div>
+                              <div class="cnt-tx">  
+                                  <h3 class="cnt-h3">Visit Our Clinic</h3>
+                                  <span class="cnt-sp">123 Dental Street,New York, NY 10001</span>
+                              </div>
+                          </div>
+                      </div> 
+                      <div class="col-lg-3">
+                          <div class="cnt-tips">
+                              <div class="cnt-icon">
+                                  <i class="fa-solid fa-calendar"></i>
+                              </div>
+                              <div class="cnt-tx">  
+                                  <h3 class="cnt-h3">Book Appointment</h3>
+                                  <span class="cnt-sp">Schedule online or call us directly</span>
+                              </div>
+                          </div>
+                      </div> 
+                   </div>
+           </div>
+       </section>
+
+<!-- =========================================
+    CONTACT FORM SECTION
+========================================= -->
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="contact-form-wrapper">
+
+                            <h2>Send Us a Message</h2>
+                            <p class="form-description">
+                                Fill out the form below and our team will get back to you shortly.
+                            </p>
+
+                            <form action="#" method="post">
+
+                                <div class="form-grid">
+
+                                    <div class="form-group">
+                                        <label for="full-name">Full Name *</label>
+                                        <input type="text" id="full-name"
+                                               name="full-name"
+                                               placeholder="John Doe" required>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="email">Email Address *</label>
+                                        <input type="email" id="email"
+                                               name="email"
+                                               placeholder="john@example.com" required>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="phone">Phone Number</label>
+                                        <input type="tel" id="phone"
+                                               name="phone"
+                                               placeholder="+1 234 567 890">
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="subject">Subject *</label>
+                                        <select id="subject" name="subject" required>
+                                            <option value="General Inquiry">General Inquiry</option>
+                                            <option value="Support">Support</option>
+                                            <option value="Appointment">Appointment</option>
+                                            <option value="Other">Other</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="form-group full-width">
+                                        <label for="message">Your Message *</label>
+                                        <textarea id="message" name="message"
+                                                  placeholder="Tell us how we can help you..."
+                                                  required></textarea>
+                                    </div>
+
+                                </div>
+
+                                <button type="submit" class="submit-btn">
+                                    <span>Send Message</span>
+                                    <span class="arrow">→</span>
+                                </button>
+
+                            </form>
+                        </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="form-image">
+                        <img src="assets/img/dentist-dd.png" alt="dentist-dd">
+                        <div class="form-series">
+                        <div class="perfectly">
+                            <div class="per-icon">
+                                <i class="fa-solid fa-headset"></i>
+                            </div>
+                            <div class="pre-text">
+                                <h4 class="pre-h4">Prefer to Talk Directly?</h4>
+                                <p class="pre-p">Our friendly team is ready to assist you with appointments and inquiries.</p>
+                            </div>
+                        </div>
+                        <div class="prefectly-button">
+                            <a href="#"><i class="fa-solid fa-phone"></i>+1 234 567 890</a>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+
+
+<section class="location-contact-section">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+    <div class="location-layout">
+
+        <!-- Left: Our Location -->
+        <div class="location-card">
+            <h2>Our Location</h2>
+            <p class="section-description">
+                Visit our modern clinic in the heart of New York.
+                We're easily accessible and have ample parking space
+                for your convenience.
+            </p>
+
+            <div class="map-container">
+
+                <!-- Map -->
+                <iframe
+                    src="https://maps.google.com/maps?q=Times%20Square%20New%20York&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Dental Clinic Location">
+                </iframe>
+
+                <!-- Location Details -->
+                <div class="location-info">
+
+                    <div class="location-info-item">
+                        <span class="location-icon pin-icon">📍</span>
+                        <div>
+                            <h4>DentaCare Dental Clinic</h4>
+                            <p>123 Dental Street,<br>
+                            New York, NY 10001,<br>
+                            United States</p>
+                        </div>
+                    </div>
+
+                    <div class="location-info-item">
+                        <span class="location-icon">◷</span>
+                        <div>
+                            <h4>Clinic Hours</h4>
+                            <p>Mon - Fri: 8:00 AM - 6:00 PM<br>
+                            Saturday: 8:00 AM - 4:00 PM<br>
+                            Sunday: Closed</p>
+                        </div>
+                    </div>
+
+                    <div class="location-info-item">
+                        <span class="location-icon">🚘</span>
+                        <div>
+                            <h4>Parking Available</h4>
+                            <p>Free parking for all patients<br>
+                            on our premises</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Contact Options -->
+        <div class="contact-card">
+            <h2>Other Ways to Reach Us</h2>
+            <p class="section-description">
+                Choose the most convenient way to get in touch.
+            </p>
+
+            <div class="contact-list">
+
+                <a href="tel:+1234567890" class="contact-item">
+                    <span class="contact-icon phone">☎</span>
+                    <div class="contact-details">
+                        <h4>Call Us</h4>
+                        <strong>+1 234 567 890</strong>
+                        <p>Mon - Sat, 8AM - 6PM</p>
+                    </div>
+                </a>
+
+                <a href="mailto:info@dentacare.com"
+                   class="contact-item">
+                    <span class="contact-icon email">✉</span>
+                    <div class="contact-details">
+                        <h4>Email Us</h4>
+                        <strong>info@dentacare.com</strong>
+                        <p>We reply within 24 hours</p>
+                    </div>
+                </a>
+
+                <a href="https://example.com/live-chat"
+                   class="contact-item">
+                    <span class="contact-icon chat">▤</span>
+                    <div class="contact-details">
+                        <div class="contact-title">
+                            <h4>Live Chat</h4>
+                            <span class="online-badge">Online</span>
+                        </div>
+                        <p>Chat with our team in real-time</p>
+                        <p>Mon - Sat, 8AM - 6PM</p>
+                    </div>
+                </a>
+
+                <a href="https://example.com/book-appointment"
+                   class="contact-item">
+                    <span class="contact-icon calendar">▦</span>
+                    <div class="contact-details">
+                        <h4>Book Online</h4>
+                        <p>Schedule your appointment easily</p>
+                        <p>Available 24/7</p>
+                    </div>
+                </a>
+
+                <a href="https://wa.me/1234567890"
+                   class="contact-item">
+                    <span class="contact-icon whatsapp">◉</span>
+                    <div class="contact-details">
+                        <h4>WhatsApp</h4>
+                        <strong>+1 234 567 890</strong>
+                        <p>Quick support via WhatsApp</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+    </div>
+</section>
+
+
+
+<!-- =========================================
+    DANGEROUS SECTION
+========================================= -->
+
+
+            <section class="dg-section">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-7">
+                            <div class="main-dg">
+                            <div class="dg-spots">
+                                <div class="dg-war">
+                                    <i class="fa-solid fa-bell"></i>
+                                </div>
+                                <div class="dg-text">
+                                    <h4 class="dg-h4">Emergency Dental Care</h4>
+                                    <p class="dg-p">Experiencing a dental emergency? We’re here for you.</p>
+                                </div>
+                            </div>
+                            <div class="main-em">
+                            <div class="emergency-tecket">
+                                <div class="em-gh">
+                                    <i class="fa-solid fa-check"></i>
+                                    <p class="em-h4">Severe toothache</p>
+                                </div>
+                                <div class="em-gh">
+                                    <i class="fa-solid fa-check"></i>
+                                    <p class="em-h4">Dental injury</p>
+                                </div>
+                                <div class="em-gh">
+                                    <i class="fa-solid fa-check"></i>
+                                    <p class="em-h4">Broken or chipped tooth</p>
+                                </div>
+                                <div class="em-gh">
+                                    <i class="fa-solid fa-check"></i>
+                                    <p class="em-h4">Swelling or infection</p>
+                                </div>
+                            </div>
+                            <div class="emergency-alarm">
+                                <a href="#"><i class="fa-solid fa-phone"></i>+1 234 567 890</a>
+                                <p class="tbn-tx">Available 24/7 for emergencies.</p>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="follow-us">
+                            <div class="title">
+                                <h4 class="title-h4">Follow Us</h4>
+                                <p class="title-p">Stay connected and follow us for dental tips, updates, and special offers.</p>
+
+                                <div class="social-icons">
+                                    <a href="#" class="social-icon facebook" aria-label="Facebook">
+                                        f
+                                    </a>
+
+                                    <a href="#" class="social-icon instagram" aria-label="Instagram">
+                                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                                            <rect x="3" y="3" width="18" height="18" rx="5"/>
+                                            <circle cx="12" cy="12" r="4"/>
+                                            <circle cx="17.5" cy="6.5" r="1" class="dot"/>
+                                        </svg>
+                                    </a>
+
+                                    <a href="#" class="social-icon linkedin" aria-label="LinkedIn">
+                                        in
+                                    </a>
+
+                                    <a href="#" class="social-icon youtube" aria-label="YouTube">
+                                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                                            <rect x="2" y="5" width="20" height="14" rx="4"/>
+                                            <path d="M10 9 L16 12 L10 15 Z" class="play"/>
+                                        </svg>
+                                    </a>
+
+                                    <a href="#" class="social-icon x-twitter" aria-label="X">
+                                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                                            <path d="M5 4 L19 20 M19 4 L5 20"/>
+                                        </svg>
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+
+<!-- =========================================
+    DENTACARE FOOTER SECTION
+========================================= -->
+        <footer class="gl-footer-section">
+            <div class="container-fluid px-4 px-lg-5">
+                <!-- Main Footer Grid Row -->
+                <div class="row g-5 justify-content-between pb-5 border-bottom border-secondary border-opacity-25">
+                    <!-- Column 1: Brand Info & Socials -->
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="gl-footer-col">
+                            <div class="gl-logo mb-3">
+                                <a href="#">
+                                    <img src="assets/img/logo-news.png" alt="logo-news" width="100%">
+                                </a>
+                            </div>
+                            <p class="gl-footer-desc">
+                                Your trusted partner for advanced dental care. We are committed to helping you achieve a healthy, beautiful smile for life.
+                            </p>
+                            <div class="gl-footer-socials">
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-facebook-f" style="color: white;"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-instagram" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-pinterest" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-youtube" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-linkedin-in" style="color: white"></i
+                                ></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Quick Links -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Quick Links</h4>
+                            <ul class="gl-footer-links">
+                                <li>
+                                    <a href="index.html"><span><i class="fa-solid fa-angle-right"></i></span> Home</a>
+                                </li>
+                                <li>
+                                    <a href="about.html"><span><i class="fa-solid fa-angle-right"></i></span> About Us</a>
+                                </li>
+                                <li>
+                                    <a href="services.html"><span><i class="fa-solid fa-angle-right"></i></span> Our Services</a>
+                                </li>
+                                <li>
+                                    <a href="our-team.html"><span><i class="fa-solid fa-angle-right"></i></span> Our Team</a>
+                                </li>
+                                <li>
+                                    <a href="blog.html"><span><i class="fa-solid fa-angle-right"></i></span> Blog</a>
+                                </li>
+                                <li>
+                                    <a href="contact.html"><span><i class="fa-solid fa-angle-right"></i></span> Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Our Services -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Our Services</h4>
+                            <ul class="gl-footer-links">
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> General Dentistry</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Cosmetic Dentistry</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Teeth Whitening</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Dental Implants</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Orthodontics</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Pediatric Dentistry</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Opening Hours -->
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Contact Us</h4>
+                            <ul class="gl-footer-contact">
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-location-dot" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>123 Dental Street,<br> New York, NY 10001, USA</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-phone" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>+1 234 567 890</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-envelope" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>info@dentacare.com</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-regular fa-alarm-clock" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span class="sp">Mon – Sat: 9:00 AM – 7:00 PM <br> Sunday: 10:00 AM – 5:00 PM</span>
+                                </li>
+                            </ul>    
+                        </div>
+                    </div>
+
+                    <!-- Column 5: Contact Us -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Subscribe Newsletter</h4>
+                            <p class="gl-footer-heading-test">Get dental tips and exclusive offers directly to your inbox.</p>
+                            <form class="sp-footer-news-form" onsubmit="event.preventDefault();">
+                                <input type="email" class="sp-foot-news-input" placeholder="Your email address">
+                                <a href="#"><button type="submit" class="sp-foot-news-btn"><i class="fa-solid fa-arrow-right"></i></button></a>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Copyright & Legal Links Row -->
+                <div class="row align-items-center justify-content-between pt-4 pb-2">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        <p class="gl-copyright-text mb-0">
+                            &copy; 2026 Glamora Salon &amp; Barber. All rights reserved.
+                        </p>
+                    </div>
+                    <div
+                        class="col-md-6 text-center text-md-end d-flex align-items-center justify-content-center justify-content-md-end gap-3 flex-wrap"
+                    >
+                        <div class="gl-legal-links">
+                            <a href="privacy-policy.html">Privacy Policy</a>
+                            <span>|</span>
+                            <a href="terms-&-conditions.html">Terms &amp; Conditions</a>
+                            <span>|</span>
+                            <a href="cookie-policy.html">Cookie Policy</a>
+                        </div>
+                        <!-- Scroll to Top Button -->
+                        <a href="#" class="gl-scroll-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+                            &uarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </body>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+</html>

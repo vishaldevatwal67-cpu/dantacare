@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Faqs</title>
+
+        <!-- Bootstrap -->
+        <link rel="stylesheet" href="assets/css/style.css"/>
+        <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="assets/css/all.min.css">
+    </head>
+
+    <body>
+<!-- =========================================
+    DENTACARE HEADER SECTION
+========================================= -->
+        <!-- =========================================
+    DENTACARE HEADER WITH MOBILE TOGGLE
+========================================= -->
+        <header class="gt-header">
+            <div class="container-fluid px-4 px-lg-5">
+                <div class="row align-items-center justify-content-between">
+                    <!-- Logo -->
+                    <div class="col-lg-2 col-md-3 col-6">
+                        <div class="gt-logo">
+                            <a href="index.html"> <img src="assets/img/logo-new.png" alt="Logo" width="100%"> </a>
+                        </div>
+                    </div>
+                    <!-- ================= DESKTOP NAVIGATION ================= -->
+                    <div class="col-lg-6 d-none d-lg-block">
+                        <nav class="gt-nav">
+                            <a href="index.html" class="active">Home</a>
+                            <a href="about.html">About</a>
+                            <!-- SERVICES DROPDOWN -->
+                            <div class="gl-dropdown">
+                                <a href="services.html" class="gt-dropdown-toggle">
+                                    Services <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="service-detail.html">General Dentistry</a>
+                                    <a href="service-detail.html">Cosmetic Dentistry</a>
+                                    <a href="service-detail.html">Teeth Whitening</a>
+                                    <a href="service-detail.html">Dental Implants</a>
+                                    <a href="service-detail.html">Orthodontics</a>
+                                    <a href="service-detail.html">Pediatric Dentistry</a>
+                                    <a href="service-detail.html">Emergency Dental Care</a>
+                                    <a href="service-detail.html">Oral Surgery</a>
+                                </div>
+                            </div>
+                            <!-- OUR TEAM DROPDOWN -->
+                            <div class="gl-dropdown">
+                                <a href="our-team.html" class="gl-dropdown-toggle">
+                                    Our Team <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="team-details.html">Team Details </a>
+                                </div>
+                            </div>
+                            <a href="pricing.html">Pricing</a>
+                
+                            <div class="gl-dropdown">
+                                <a href="blog.html" class="gl-dropdown-toggle">
+                                    Blog <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="blog-details.html">Blog Details</a>
+                                </div>
+                            </div>
+                            <a href="contact.html">Contact</a>
+                        </nav>
+                    </div>
+                    <!-- ================= RIGHT ACTIONS ================= -->
+                    <div class="col-lg-4 col-md-9 col-6 d-flex align-items-center justify-content-end gap-3">
+                        <!-- contact Button -->
+                        <div class="gl-header-btn-wrap d-none d-md-block">
+                            <a href="booking.html" class="gl-call-btn">
+                              <i class="fa-solid fa-phone"></i>  +1 123 456 789
+                            </a>
+                        </div>
+                        <!-- Appointment Button -->
+                        <div class="gl-header-btn-wrap d-none d-md-block">
+                            <a href="booking.html" class="gl-appointment-btn">
+                                Book Appointment <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                        <!-- Mobile Toggle -->
+                        <button
+                            class="gl-mobile-toggler d-lg-none"
+                            type="button"
+                            data-bs-toggle="offcanvas"
+                            data-bs-target="#glMobileMenu"
+                            aria-controls="glMobileMenu"
+                            aria-label="Toggle navigation"
+                        >
+                            <span></span> <span></span> <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+<!-- ========================================================= -->
+<!-- ================= MOBILE OFFCANVAS MENU ================= -->
+<!-- ========================================================= -->
+        <div class="offcanvas offcanvas-end gl-mobile-menu"
+            tabindex="-1"
+            id="glMobileMenu"
+            aria-labelledby="glMobileMenuLabel">
+            <!-- Mobile Menu Header -->
+            <div class="offcanvas-header">
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <!-- Mobile Menu Body -->
+            <div class="offcanvas-body">
+                <nav class="gl-mobile-nav">
+                    <a href="index.html" class="active"> Home </a>
+                    <a href="about.html"> About </a>
+                    <!-- ================= MOBILE SERVICES ================= -->
+                    <div class="gl-mobile-dropdown">
+                        <a href="services.html" class="gl-mobile-dropdown-toggle">
+                            Services <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="service-detail.html">Hair Cut & Styling</a>
+                            <a href="service-detail.html">Hair Coloring</a>
+                            <a href="service-detail.html">Men's Grooming</a>
+                            <a href="service-detail.html">Facial & Skincare</a>
+                            <a href="service-detail.html">Nail Care</a>
+                            <a href="service-detail.html">Beard Care</a>
+                            <a href="service-detail.html">Spa & Massage</a>
+                            <a href="service-detail.html">Bridal Makeup</a>
+                        </div>
+                    </div>
+                    <!-- ================= MOBILE OUR TEAM ================= -->
+                    <div class="gl-mobile-dropdown">
+                        <a href="our-team.html" class="gl-mobile-dropdown-toggle">
+                            Our Team <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="team-details.html">Team Details</a>
+                        </div>
+                    </div>
+                    <a href="pricing.html"> Pricing </a>
+                    <div class="gl-mobile-dropdown">
+                        <a href="blog.html" class="gl-mobile-dropdown-toggle">
+                            Blog <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="blog-details.html">Blog Details</a>
+                        </div>
+                    </div>
+                    <a href="contact.html"> Contact </a>
+                </nav>
+                <!-- Mobile Appointment -->
+                <div class="gl-mobile-appointment">
+                    <a href="booking.html" class="gl-appointment-btn">
+                        Book Appointment <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+<!-- =========================================
+    DENTACARE HERO SECTION
+========================================= -->
+       <section class="faqs-hero-section">
+           <div class="container">
+               <div class="row">
+                   <div class="col-lg-5">
+                       <div class="blog-text">
+                           <span class="pr-ps-target">Home > FAQ</span>
+                           <h1 class="pr-target">Frequently Asked<br><span class="price-st">Questions</span></h1>
+                           <p class="faqs-target">Find answers to common questions about our dental services, appointments, treatments, and care.</p>
+                       </div>
+                   </div>
+               </div>
+               <div class="row">
+                   <div class="col">
+                       <div class="row faqs-dovlope">
+                      <div class="col-lg-3">
+                          <div class="cnts-tips">
+                              <div class="cnt-icon">
+                                  <i class="fa-solid fa-phone"></i>
+                              </div>
+                              <div class="cnt-tx">  
+                                  <h3 class="cnt-h3">Quick Answers</h3>
+                                  <span class="cnt-sp">Find what you need</span>
+                              </div>
+                          </div>
+                      </div> 
+                      <div class="col-lg-3">
+                          <div class="cnts-tips">
+                              <div class="cnt-icon">
+                                  <i class="fa-solid fa-envelope"></i>
+                              </div>
+                              <div class="cnt-tx">  
+                                  <h3 class="cnt-h3">Trusted Information</h3>
+                                  <span class="cnt-sp">Accurate & Reliable</span>
+                              </div>
+                          </div>
+                      </div> 
+                      <div class="col-lg-3">
+                          <div class="cnts-tips">
+                              <div class="cnt-icon">
+                                  <i class="fa-solid fa-location-dot"></i>
+                              </div>
+                              <div class="cnt-tx">  
+                                  <h3 class="cnt-h3">Still Have Questions?</h3>
+                                  <span class="cnt-sp">We're here to help</span>
+                              </div>
+                          </div>
+                      </div> 
+                      <div class="col-lg-3">
+                          <div class="cnts-tips">
+                              <div class="cnt-icon">
+                                  <i class="fa-solid fa-calendar"></i>
+                              </div>
+                              <div class="cnt-tx">  
+                                  <h3 class="cnt-h3">Book Appointment</h3>
+                                  <span class="cnt-sp">Get started today</span>
+                              </div>
+                          </div>
+                      </div> 
+                   </div>
+                   </div>
+               </div>
+           </div>
+       </section>
+
+
+
+       <section class="faqs-st">
+        <div class="container">
+           <div class="row">
+               <div class="col-lg-8">
+                   <div class="faqs-main">
+                       <div class="faqs-tx">
+                            <div class="ic-faq">
+                                <i class="fa-solid fa-tooth"></i>
+                            </div>
+                            <div class="tx-faq">
+                                <h3 class="faqs-h3">General Questions</h3>
+                                <p class="faqs-p">Basic information about DentaCare and our services.</p>
+                            </div>
+                       </div>
+                         <div class="accordion" id="accordionExample">
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                What dental services do you offer?
+                              </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                Are you accepting new patients?
+                              </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                Do you offer emergency dental care?
+                              </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingfour">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefour" aria-expanded="false" aria-controls="collapsefour">
+                                What are your clinic hours?
+                              </button>
+                            </h2>
+                            <div id="collapsefour" class="accordion-collapse collapse" aria-labelledby="headingfour" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingfive">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefive" aria-expanded="false" aria-controls="collapsefive">
+                                Where are you located?
+                              </button>
+                            </h2>
+                            <div id="collapsefive" class="accordion-collapse collapse" aria-labelledby="headingfive" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                   </div>
+                   <div class="faqs-main">
+                       <div class="faqs-tx">
+                            <div class="ic-faq">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div class="tx-faq">
+                                <h3 class="faqs-h3">Appointments</h3>
+                                <p class="faqs-p">Information about booking and managing your visits</p>
+                            </div>
+                       </div>
+                         <div class="accordion" id="accordionExample">
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                How can I book an appointment?
+                              </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                               Can I reschedule or cancel my appointment?
+                              </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                Do I need to fill out any forms before my visit?
+                              </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingfour">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefour" aria-expanded="false" aria-controls="collapsefour">
+                                How early should I arrive for my appointment?
+                              </button>
+                            </h2>
+                            <div id="collapsefour" class="accordion-collapse collapse" aria-labelledby="headingfour" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                   </div>
+                   <div class="faqs-main">
+                       <div class="faqs-tx">
+                            <div class="ic-faq">
+                                <i class="fa-solid fa-film"></i>
+                            </div>
+                            <div class="tx-faq">
+                                <h3 class="faqs-h3">Payment & Insurance</h3>
+                                <p class="faqs-p">Details about payment options and insurance coverage</p>
+                            </div>
+                       </div>
+                         <div class="accordion" id="accordionExample">
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                Do you accept dental insurance?
+                              </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                What payment methods do you accept?
+                              </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                Do you offer payment plans?
+                              </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingfour">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefour" aria-expanded="false" aria-controls="collapsefour">
+                               How much do dental treatments cost?
+                              </button>
+                            </h2>
+                            <div id="collapsefour" class="accordion-collapse collapse" aria-labelledby="headingfour" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                   </div>
+                   <div class="faqs-main">
+                       <div class="faqs-tx">
+                            <div class="ic-faq">
+                                <i class="fa-regular fa-folder"></i>
+                            </div>
+                            <div class="tx-faq">
+                                <h3 class="faqs-h3">Treatments & Procedures</h3>
+                                <p class="faqs-p">Information about common dental treatments</p>
+                            </div>
+                       </div>
+                         <div class="accordion" id="accordionExample">
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                Is teeth whitening safe?
+                              </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                How long do dental implants last?
+                              </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                Does getting braces hurt?
+                              </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingfour">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefour" aria-expanded="false" aria-controls="collapsefour">
+                                How often should I have a dental checkup?
+                              </button>
+                            </h2>
+                            <div id="collapsefour" class="accordion-collapse collapse" aria-labelledby="headingfour" data-bs-parent="#accordionExample">
+                              <div class="accordion-body">
+                                <span>We offer a comprehensive range of dental services including general dentistry, cosmetic dentistry, restorative treatments, orthodontics, pediatric dentistry, and emergency dental care.</span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                   </div>
+               </div>
+               <div class="col-lg-4">
+                <div class="still">
+                    <div class="faqs-tx">
+                            <div class="st-faq">
+                                <i class="fa-regular fa-folder"></i>
+                            </div>
+                            <div class="tx-faq">
+                                <h3 class="st-h3">Treatments & Procedures</h3>
+                                <p class="st-p">Information about common dental treatments</p>
+                            </div>
+                    </div>
+                    <div class="still-btn">
+                        <a href="#">Contact Us →</a>
+                    </div>
+                </div>
+
+                <div class="faqs-categiry">
+                            <div class="oral-tx">
+                                <div class="hx">
+                                <i class="fa-solid fa-phone"></i>
+                                <h4 class="oral-hx"><span class="ss-fq">Call Us</span><br>+1 234 567 890</h4>
+                            </div>
+                            <div class="gx">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+                            </div>
+                            <div class="oral-tx">
+                                <div class="hx">
+                                <i class="fa-solid fa-envelope"></i>
+                                <h4 class="oral-hx"><span class="ss-fq">Email Us</span><br>info@dentacare.com</h4>
+                            </div>
+                            <div class="gx">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+                            </div>
+                            <div class="oral-tx">
+                                <div class="hx">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <h4 class="oral-hx"><span class="ss-fq">Visit Our Clinic</span><br>123 Dental Street,<br>New York, NY 10001</h4>
+                            </div>
+                            <div class="gx">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="persnal-idea">
+                        <div class="safe-tx">
+                            <h3 class="needs">Need a<br> Personalized Answer?</h3>
+                            <p class="pre-san">Book a consultation with our expert dentists and get personalized advice for your dental health.</p>
+                        </div>
+                        <div class="apt-btn">
+                            <a href="#">Book Appointment →</a>
+                        </div>
+                    </div>
+                    <div class="quick-link">
+                        <div class="blog-categiry">
+                            <div class="tryal-uper">
+                                <h4 class="tryal-h4">Quick Links</h4>
+                            </div>
+                            <div class="oral-tx">
+                                <div class="hx">
+                                <i class="fa-solid fa-tooth"></i>
+                                <h4 class="oral-h">Our Services</h4>
+                            </div>
+                            <div class="gx">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+                            </div>
+                            <div class="oral-tx">
+                                <div class="hx">
+                                <i class="fa-solid fa-shuffle"></i>
+                                <h4 class="oral-h">Meet Our Team</h4>
+                            </div>
+                            <div class="gx">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+                            </div>
+                            <div class="oral-tx">
+                                <div class="hx">
+                                <i class="fa-solid fa-tooth"></i>
+                                <h4 class="oral-h">Pricing & Plans</h4>
+                            </div>
+                            <div class="gx">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+                            </div>
+                            <div class="oral-tx">
+                                <div class="hx">
+                                <i class="fa-solid fa-hand-point-right"></i>
+                                <h4 class="oral-h">Patient Reviews</h4>
+                            </div>
+                            <div class="gx">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+                            </div>
+                            <div class="oral-tx">
+                                <div class="hx">
+                                <i class="fa-solid fa-minimize"></i>
+                                <h4 class="oral-h">Contact Us</h4>
+                            </div>
+                            <div class="gx">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+                            </div>
+                            <div class="oral-tx">
+                                <div class="hx">
+                                <i class="fa-brands fa-squarespace"></i>
+                                <h4 class="oral-h">Book Appointment</h4>
+                            </div>
+                            <div class="gx">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+               </div>
+           </div>
+       </div>
+       </section>
+
+
+<!-- =========================================
+    DENTACARE FOOTER SECTION
+========================================= -->
+        <footer class="gl-footer-section">
+            <div class="container-fluid px-4 px-lg-5">
+                <!-- Main Footer Grid Row -->
+                <div class="row g-5 justify-content-between pb-5 border-bottom border-secondary border-opacity-25">
+                    <!-- Column 1: Brand Info & Socials -->
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="gl-footer-col">
+                            <div class="gl-logo mb-3">
+                                <a href="#">
+                                    <img src="assets/img/logo-news.png" alt="" width="100%">
+                                </a>
+                            </div>
+                            <p class="gl-footer-desc">
+                                Your trusted partner for advanced dental care. We are committed to helping you achieve a healthy, beautiful smile for life.
+                            </p>
+                            <div class="gl-footer-socials">
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-facebook-f" style="color: white;"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-instagram" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-pinterest" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-youtube" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-linkedin-in" style="color: white"></i
+                                ></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Quick Links -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Quick Links</h4>
+                            <ul class="gl-footer-links">
+                                <li>
+                                    <a href="index.html"><span><i class="fa-solid fa-angle-right"></i></span> Home</a>
+                                </li>
+                                <li>
+                                    <a href="about.html"><span><i class="fa-solid fa-angle-right"></i></span> About Us</a>
+                                </li>
+                                <li>
+                                    <a href="services.html"><span><i class="fa-solid fa-angle-right"></i></span> Our Services</a>
+                                </li>
+                                <li>
+                                    <a href="our-team.html"><span><i class="fa-solid fa-angle-right"></i></span> Our Team</a>
+                                </li>
+                                <li>
+                                    <a href="blog.html"><span><i class="fa-solid fa-angle-right"></i></span> Blog</a>
+                                </li>
+                                <li>
+                                    <a href="contact.html"><span><i class="fa-solid fa-angle-right"></i></span> Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Our Services -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Our Services</h4>
+                            <ul class="gl-footer-links">
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> General Dentistry</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Cosmetic Dentistry</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Teeth Whitening</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Dental Implants</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Orthodontics</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Pediatric Dentistry</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Opening Hours -->
+                   <div class="col-lg-3 col-md-6 col-12">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Contact Us</h4>
+                            <ul class="gl-footer-contact">
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-location-dot" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>123 Dental Street,<br> New York, NY 10001, USA</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-phone" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>+1 234 567 890</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-envelope" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>info@dentacare.com</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-regular fa-alarm-clock" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span class="sp">Mon – Sat: 9:00 AM – 7:00 PM <br> Sunday: 10:00 AM – 5:00 PM</span>
+                                </li>
+                            </ul>    
+                        </div>
+                    </div>
+
+                    <!-- Column 5: Contact Us -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Subscribe Newsletter</h4>
+                            <p class="gl-footer-heading-test">Get dental tips and exclusive offers directly to your inbox.</p>
+                            <form class="sp-footer-news-form" onsubmit="event.preventDefault();">
+                                <input type="email" class="sp-foot-news-input" placeholder="Your email address">
+                                <a href="#"><button type="submit" class="sp-foot-news-btn"><i class="fa-solid fa-arrow-right"></i></button></a>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Copyright & Legal Links Row -->
+                <div class="row align-items-center justify-content-between pt-4 pb-2">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        <p class="gl-copyright-text mb-0">
+                            &copy; 2026 Glamora Salon &amp; Barber. All rights reserved.
+                        </p>
+                    </div>
+                    <div
+                        class="col-md-6 text-center text-md-end d-flex align-items-center justify-content-center justify-content-md-end gap-3 flex-wrap"
+                    >
+                        <div class="gl-legal-links">
+                            <a href="privacy-policy.html">Privacy Policy</a>
+                            <span>|</span>
+                            <a href="terms-&-conditions.html">Terms &amp; Conditions</a>
+                            <span>|</span>
+                            <a href="cookie-policy.html">Cookie Policy</a>
+                        </div>
+                        <!-- Scroll to Top Button -->
+                        <a
+                            href="#"
+                            class="gl-scroll-top-btn"
+                            onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+                            &uarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </body>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+</html>

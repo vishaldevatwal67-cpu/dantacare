@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Booking</title>
+
+        <!-- Bootstrap -->
+        <link rel="stylesheet" href="assets/css/style.css"/>
+        <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="assets/css/all.min.css">
+    </head>
+
+    <body>
+<!-- =========================================
+    DENTACARE HEADER SECTION
+========================================= -->
+        <!-- =========================================
+    DENTACARE HEADER WITH MOBILE TOGGLE
+========================================= -->
+        <header class="gt-header">
+            <div class="container-fluid px-4 px-lg-5">
+                <div class="row align-items-center justify-content-between">
+                    <!-- Logo -->
+                    <div class="col-lg-2 col-md-3 col-6">
+                        <div class="gt-logo">
+                            <a href="index.html"> <img src="assets/img/logo-new.png" alt="Logo" width="100%"> </a>
+                        </div>
+                    </div>
+                    <!-- ================= DESKTOP NAVIGATION ================= -->
+                    <div class="col-lg-6 d-none d-lg-block">
+                        <nav class="gt-nav">
+                            <a href="index.html" class="active">Home</a>
+                            <a href="about.html">About</a>
+                            <!-- SERVICES DROPDOWN -->
+                            <div class="gl-dropdown">
+                                <a href="services.html" class="gt-dropdown-toggle">
+                                    Services <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="service-detail.html">General Dentistry</a>
+                                    <a href="service-detail.html">Cosmetic Dentistry</a>
+                                    <a href="service-detail.html">Teeth Whitening</a>
+                                    <a href="service-detail.html">Dental Implants</a>
+                                    <a href="service-detail.html">Orthodontics</a>
+                                    <a href="service-detail.html">Pediatric Dentistry</a>
+                                    <a href="service-detail.html">Emergency Dental Care</a>
+                                    <a href="service-detail.html">Oral Surgery</a>
+                                </div>
+                            </div>
+                            <!-- OUR TEAM DROPDOWN -->
+                            <div class="gl-dropdown">
+                                <a href="our-team.html" class="gl-dropdown-toggle">
+                                    Our Team <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="team-details.html">Team Details </a>
+                                </div>
+                            </div>
+                            <a href="pricing.html">Pricing</a>
+                
+                            <div class="gl-dropdown">
+                                <a href="blog.html" class="gl-dropdown-toggle">
+                                    Blog <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="blog-details.html">Blog Details</a>
+                                </div>
+                            </div>
+                            <a href="contact.html">Contact</a>
+                        </nav>
+                    </div>
+                    <!-- ================= RIGHT ACTIONS ================= -->
+                    <div class="col-lg-4 col-md-9 col-6 d-flex align-items-center justify-content-end gap-3">
+                        <!-- contact Button -->
+                        <div class="gl-header-btn-wrap d-none d-md-block">
+                            <a href="booking.html" class="gl-call-btn">
+                              <i class="fa-solid fa-phone"></i>  +1 123 456 789
+                            </a>
+                        </div>
+                        <!-- Appointment Button -->
+                        <div class="gl-header-btn-wrap d-none d-md-block">
+                            <a href="booking.html" class="gl-appointment-btn">
+                                Book Appointment <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                        <!-- Mobile Toggle -->
+                        <button
+                            class="gl-mobile-toggler d-lg-none"
+                            type="button"
+                            data-bs-toggle="offcanvas"
+                            data-bs-target="#glMobileMenu"
+                            aria-controls="glMobileMenu"
+                            aria-label="Toggle navigation"
+                        >
+                            <span></span> <span></span> <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+<!-- ========================================================= -->
+<!-- ================= MOBILE OFFCANVAS MENU ================= -->
+<!-- ========================================================= -->
+        <div class="offcanvas offcanvas-end gl-mobile-menu"
+            tabindex="-1"
+            id="glMobileMenu"
+            aria-labelledby="glMobileMenuLabel">
+            <!-- Mobile Menu Header -->
+            <div class="offcanvas-header">
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <!-- Mobile Menu Body -->
+            <div class="offcanvas-body">
+                <nav class="gl-mobile-nav">
+                    <a href="index.html" class="active"> Home </a>
+                    <a href="about.html"> About </a>
+                    <!-- ================= MOBILE SERVICES ================= -->
+                    <div class="gl-mobile-dropdown">
+                        <a href="services.html" class="gl-mobile-dropdown-toggle">
+                            Services <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="service-detail.html">Hair Cut & Styling</a>
+                            <a href="service-detail.html">Hair Coloring</a>
+                            <a href="service-detail.html">Men's Grooming</a>
+                            <a href="service-detail.html">Facial & Skincare</a>
+                            <a href="service-detail.html">Nail Care</a>
+                            <a href="service-detail.html">Beard Care</a>
+                            <a href="service-detail.html">Spa & Massage</a>
+                            <a href="service-detail.html">Bridal Makeup</a>
+                        </div>
+                    </div>
+                    <!-- ================= MOBILE OUR TEAM ================= -->
+                    <div class="gl-mobile-dropdown">
+                        <a href="our-team.html" class="gl-mobile-dropdown-toggle">
+                            Our Team <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="team-details.html">Team Details</a>
+                        </div>
+                    </div>
+                    <a href="pricing.html"> Pricing </a>
+                    <div class="gl-mobile-dropdown">
+                        <a href="blog.html" class="gl-mobile-dropdown-toggle">
+                            Blog <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="blog-details.html">Blog Details</a>
+                        </div>
+                    </div>
+                    <a href="contact.html"> Contact </a>
+                </nav>
+                <!-- Mobile Appointment -->
+                <div class="gl-mobile-appointment">
+                    <a href="booking.html" class="gl-appointment-btn">
+                        Book Appointment <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+<!-- =========================================
+    DENTACARE HERO SECTION
+========================================= -->
+       <section class="faqs-hero-section">
+           <div class="container">
+               <div class="row">
+                   <div class="col-lg-5">
+                       <div class="blog-text">
+                           <span class="pr-ps-target">Home > Book Appointment</span>
+                           <h1 class="pr-target">Book Your<br><span class="price-st">Appointment</span></h1>
+                           <p class="faqs-target">Take the first step towards a healthier, brighter smile. Schedule your visit with our expert dental team.</p>
+                       </div>
+                   </div>
+               </div>
+               <div class="row">
+                   <div class="col">
+                       <div class="row faqs-dovlope">
+                      <div class="col-lg-3">
+                          <div class="cnts-tips">
+                              <div class="cnt-icon">
+                                  <i class="fa-solid fa-phone"></i>
+                              </div>
+                              <div class="cnt-tx">  
+                                  <h3 class="cnt-h3">Easy Booking</h3>
+                                  <span class="cnt-sp">Quick & simple process</span>
+                              </div>
+                          </div>
+                      </div> 
+                      <div class="col-lg-3">
+                          <div class="cnts-tips">
+                              <div class="cnt-icon">
+                                  <i class="fa-solid fa-envelope"></i>
+                              </div>
+                              <div class="cnt-tx">  
+                                  <h3 class="cnt-h3">Experienced Dentists</h3>
+                                  <span class="cnt-sp">Trusted dental professionals</span>
+                              </div>
+                          </div>
+                      </div> 
+                      <div class="col-lg-3">
+                          <div class="cnts-tips">
+                              <div class="cnt-icon">
+                                  <i class="fa-solid fa-location-dot"></i>
+                              </div>
+                              <div class="cnt-tx">  
+                                  <h3 class="cnt-h3">Personalized Care</h3>
+                                  <span class="cnt-sp">Tailored to your needs</span>
+                              </div>
+                          </div>
+                      </div> 
+                   </div>
+                   </div>
+               </div>
+           </div>
+       </section>
+
+        <section class="dite-seat">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <div class="booking-steps">
+                            <div class="step active">
+                                <div class="step-circle">1</div>
+                                <div class="step-label">Select Service</div>
+                            </div>
+
+                            <div class="step">
+                                <div class="step-circle">2</div>
+                                <div class="step-label">Choose Date &amp; Time</div>
+                            </div>
+
+                            <div class="step">
+                                <div class="step-circle">3</div>
+                                <div class="step-label">Your Details</div>
+                            </div>
+
+                            <div class="step">
+                                <div class="step-circle">4</div>
+                                <div class="step-label">Confirmation</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <section class="faqs-st">
+        <div class="container">
+           <div class="row">
+               <div class="col-lg-8">
+                    <div class="shaw-item">
+                        
+                    <div class="appointment-container">
+
+                      <!-- Section 1: Select Service -->
+                      <section class="appointment-section">
+                        <h2>1. Select Your Service</h2>
+                        <p class="section-subtitle">Choose the treatment you would like to book</p>
+
+                        <div class="service-grid">
+                          <label class="service-card selected">
+                            <input type="radio" name="service" value="General Dentistry" checked>
+                            <span class="service-icon">🦷</span>
+                            <span class="service-info">
+                              <strong>General Dentistry</strong>
+                              <small>Cleaning, checkups, fillings</small>
+                            </span>
+                            <span class="check-mark">✓</span>
+                          </label>
+
+                          <label class="service-card">
+                            <input type="radio" name="service" value="Cosmetic Dentistry">
+                            <span class="service-icon">🦷</span>
+                            <span class="service-info">
+                              <strong>Cosmetic Dentistry</strong>
+                              <small>Teeth whitening, veneers</small>
+                            </span>
+                            <span class="check-mark">✓</span>
+                          </label>
+
+                          <label class="service-card">
+                            <input type="radio" name="service" value="Orthodontics">
+                            <span class="service-icon">♙</span>
+                            <span class="service-info">
+                              <strong>Orthodontics</strong>
+                              <small>Braces, aligners</small>
+                            </span>
+                            <span class="check-mark">✓</span>
+                          </label>
+
+                          <label class="service-card">
+                            <input type="radio" name="service" value="Pediatric Dentistry">
+                            <span class="service-icon">🦷</span>
+                            <span class="service-info">
+                              <strong>Pediatric Dentistry</strong>
+                              <small>Gentle care for kids</small>
+                            </span>
+                            <span class="check-mark">✓</span>
+                          </label>
+
+                          <label class="service-card">
+                            <input type="radio" name="service" value="Restorative Dentistry">
+                            <span class="service-icon">♧</span>
+                            <span class="service-info">
+                              <strong>Restorative Dentistry</strong>
+                              <small>Crowns, bridges, implants</small>
+                            </span>
+                            <span class="check-mark">✓</span>
+                          </label>
+
+                          <label class="service-card">
+                            <input type="radio" name="service" value="Emergency Care">
+                            <span class="service-icon">🦷</span>
+                            <span class="service-info">
+                              <strong>Emergency Care</strong>
+                              <small>Urgent dental treatment</small>
+                            </span>
+                            <span class="check-mark">✓</span>
+                          </label>
+                        </div>
+                      </section>
+
+                      <!-- Section 2: Choose Dentist -->
+                      <section class="appointment-section">
+                        <h2>2. Choose Your Dentist</h2>
+                        <p class="section-subtitle">Select a preferred dentist for your appointment</p>
+
+                        <div class="dentist-grid">
+                          <label class="dentist-card selected">
+                            <input type="radio" name="dentist" value="Dr. Sarah Mitchell" checked>
+                            <img src="assets/img/non-1.png" alt="Dr. Sarah Mitchell">
+                            <span class="dentist-check">✓</span>
+                            <strong>Dr. Sarah Mitchell</strong>
+                            <small>Cosmetic Dentist</small>
+                          </label>
+
+                          <label class="dentist-card">
+                            <input type="radio" name="dentist" value="Dr. James Wilson">
+                            <img src="assets/img/non-2.png" alt="Dr. James Wilson">
+                            <span class="dentist-check">✓</span>
+                            <strong>Dr. James Wilson</strong>
+                            <small>Dental Surgeon</small>
+                          </label>
+
+                          <label class="dentist-card">
+                            <input type="radio" name="dentist" value="Dr. Emily Carter">
+                            <img src="assets/img/non-1.png" alt="Dr. Emily Carter">
+                            <span class="dentist-check">✓</span>
+                            <strong>Dr. Emily Carter</strong>
+                            <small>Pediatric Dentist</small>
+                          </label>
+
+                          <label class="dentist-card">
+                            <input type="radio" name="dentist" value="Dr. Robert Lee">
+                            <img src="assets/img/non-3.png" alt="Dr. Robert Lee">
+                            <span class="dentist-check">✓</span>
+                            <strong>Dr. Robert Lee</strong>
+                            <small>Orthodontist</small>
+                          </label>
+                        </div>
+                      </section>
+
+                      <!-- Section 3: Date and Time -->
+                      <section class="appointment-section">
+                        <h2>3. Select Date &amp; Time</h2>
+                        <p class="section-subtitle">Pick a convenient date and time for your visit</p>
+
+                        <div class="schedule-grid">
+
+                         
+                            <div class="calendar">
+                              <div class="calendar-header">
+                                <span>‹</span>
+                                <strong>October 2026</strong>
+                                <span>›</span>
+                              </div>
+
+                              <div class="calendar-days">
+                                <span>Sun</span><span>Mon</span><span>Tue</span>
+                                <span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+                              </div>
+
+                              <div class="calendar-dates">
+                                <span></span><span></span><span></span>
+                                <label><input type="radio" name="date"><span>1</span></label>
+                                <label><input type="radio" name="date"><span>2</span></label>
+                                <label><input type="radio" name="date"><span>3</span></label>
+                                <label><input type="radio" name="date"><span>4</span></label>
+
+                                <label><input type="radio" name="date"><span>5</span></label>
+                                <label><input type="radio" name="date"><span>6</span></label>
+                                <label><input type="radio" name="date"><span>7</span></label>
+                                <label><input type="radio" name="date"><span>8</span></label>
+                                <label><input type="radio" name="date"><span>9</span></label>
+                                <label><input type="radio" name="date"><span>10</span></label>
+                                <label><input type="radio" name="date"><span>11</span></label>
+
+                                <label><input type="radio" name="date"><span>12</span></label>
+                                <label><input type="radio" name="date"><span>13</span></label>
+                                <label><input type="radio" name="date"><span>14</span></label>
+                                <label><input type="radio" name="date" checked><span>15</span></label>
+                                <label><input type="radio" name="date"><span>16</span></label>
+                                <label><input type="radio" name="date"><span>17</span></label>
+                                <label><input type="radio" name="date"><span>18</span></label>
+
+                                <label><input type="radio" name="date"><span>19</span></label>
+                                <label><input type="radio" name="date"><span>20</span></label>
+                                <label><input type="radio" name="date"><span>21</span></label>
+                                <label><input type="radio" name="date"><span>22</span></label>
+                                <label><input type="radio" name="date"><span>23</span></label>
+                                <label><input type="radio" name="date"><span>24</span></label>
+                                <label><input type="radio" name="date"><span>25</span></label>
+
+                                <label><input type="radio" name="date"><span>26</span></label>
+                                <label><input type="radio" name="date"><span>27</span></label>
+                                <label><input type="radio" name="date"><span>28</span></label>
+                                <label><input type="radio" name="date"><span>29</span></label>
+                                <label><input type="radio" name="date"><span>30</span></label>
+                                <label><input type="radio" name="date"><span>31</span></label>
+                              </div>
+                            </div>
+
+
+                          <div class="time-selection">
+                            <h3>Available Time Slots</h3>
+                            <p class="selected-date" id="selectedDateText">Thursday, October 15, 2026</p>
+
+                            <div class="time-grid">
+                              <label class="time-slot"><input type="radio" name="time" value="09:00 AM"><span>09:00 AM</span></label>
+                              <label class="time-slot"><input type="radio" name="time" value="09:30 AM"><span>09:30 AM</span></label>
+                              <label class="time-slot active"><input type="radio" name="time" value="10:00 AM" checked><span>10:00 AM</span></label>
+                              <label class="time-slot"><input type="radio" name="time" value="10:30 AM"><span>10:30 AM</span></label>
+                              <label class="time-slot"><input type="radio" name="time" value="11:00 AM"><span>11:00 AM</span></label>
+                              <label class="time-slot"><input type="radio" name="time" value="11:30 AM"><span>11:30 AM</span></label>
+                              <label class="time-slot"><input type="radio" name="time" value="02:00 PM"><span>02:00 PM</span></label>
+                              <label class="time-slot"><input type="radio" name="time" value="02:30 PM"><span>02:30 PM</span></label>
+                              <label class="time-slot"><input type="radio" name="time" value="03:00 PM"><span>03:00 PM</span></label>
+                              <label class="time-slot"><input type="radio" name="time" value="03:30 PM"><span>03:30 PM</span></label>
+                              <label class="time-slot"><input type="radio" name="time" value="04:00 PM"><span>04:00 PM</span></label>
+                              <label class="time-slot"><input type="radio" name="time" value="04:30 PM"><span>04:30 PM</span></label>
+                            </div>
+                          </div>
+
+                        </div>
+                        <input type="hidden" name="appointment_date" id="appointmentDate" value="2026-10-15">
+                      </section>
+
+                      <!-- Section 4: Patient Details -->
+                      <section class="appointment-section">
+                        <h2>4. Your Details</h2>
+                        <p class="section-subtitle">Please provide your information to confirm the appointment</p>
+
+                        <form class="patient-form" id="appointmentForm">
+                          <div class="form-field">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="full_name" placeholder="John Doe" required>
+                          </div>
+
+                          <div class="form-field">
+                            <label for="birthDate">Date of Birth</label>
+                            <input type="date" id="birthDate" name="birth_date">
+                          </div>
+
+                          <div class="form-field">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                          </div>
+
+                          <div class="form-field">
+                            <label for="reason">Reason for Visit</label>
+                            <select id="reason" name="reason">
+                              <option value="General Checkup">General Checkup</option>
+                              <option value="Tooth Pain">Tooth Pain</option>
+                              <option value="Cleaning">Cleaning</option>
+                              <option value="Cosmetic Treatment">Cosmetic Treatment</option>
+                              <option value="Orthodontic Consultation">Orthodontic Consultation</option>
+                              <option value="Other">Other</option>
+                            </select>
+                          </div>
+
+                          <div class="form-field">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+1 234 567 890" required>
+                          </div>
+
+                          <div class="form-field">
+                            <label for="notes">Additional Notes (Optional)</label>
+                            <textarea id="notes" name="notes" placeholder="Let us know if you have any specific concerns..."></textarea>
+                          </div>
+
+                          <div class="form-submit">
+                            <button type="submit" class="confirm-btn">
+                              Confirm Appointment <span>→</span>
+                            </button>
+                          </div>
+                        </form>
+                      </section>
+
+                    </div>
+
+                    </div>
+               </div>
+               <div class="col-lg-4">
+                <div class="main-card-appoint">
+                    <div class="appoint-tx">
+                        <h4 class="appoint-h4">Appointment Summary</h4>
+                    </div>
+                    <div class="appointment-str">
+                            <div class="oral-tx">
+                                <div class="hx">
+                                <i class="fa-solid fa-tooth"></i>
+                                <h4 class="oral-hx"><span class="ss-fq">Service</span><br>General Dentistry</h4>
+                            </div>
+                            <div class="gx">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+                            </div>
+                            <div class="oral-tx">
+                                <div class="hx">
+                                <i class="fa-solid fa-user"></i>
+                                <h4 class="oral-hx"><span class="ss-fq">Dentist</span><br>Dr. Sarah Mitchell</h4>
+                            </div>
+                            <div class="gx">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+                            </div>
+                            <div class="oral-tx">
+                                <div class="hx">
+                                <i class="fa-solid fa-folder"></i>
+                                <h4 class="oral-hx"><span class="ss-fq">Date & Time</span><br>Thu, Oct 15, 2026</h4>
+                            </div>
+                            <div class="gx">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="scaut">
+                    <div class="booking-tx">
+                            <div class="sts-faq">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="tx-faq">
+                                <h3 class="sc-h3">Need Help Booking?</h3>
+                                <p class="sc-p">Call us and our team will be happy to assist you.</p>
+                                <h4 class="st-score">+1 234 567 890</h4>
+                            </div>
+                    </div>
+                </div>
+
+                    <div class="special-information">
+                        <div class="scop-image">
+                            <img src="assets/img/information.png" alt="information">
+                        </div>
+                        <div class="inform-idea">
+                            <div class="oral-tx">
+                             <div class="hx">
+                                <div class="fles-up">
+                                <i class="fa-brands fa-dropbox"></i>
+                                </div>
+                                <div class="free-side">
+                                <h4 class="oral-uv">Modern Facilities</h4>
+                                <p class="clinic">State-of-the-art dental technology</p>
+                                </div>
+                             </div>
+                            </div>
+                            <div class="oral-tx">
+                             <div class="hx">
+                                <div class="fles-up">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                </div>
+                                <div class="free-side">
+                                <h4 class="oral-uv">Comfortable Environment</h4>
+                                <p class="clinic">Clean, safe and relaxing clinic</p>
+                                </div>
+                             </div>
+                            </div>
+                            <div class="oral-tx">
+                             <div class="hx">
+                                <div class="fles-up">
+                               <i class="fa-solid fa-shield-halved"></i>
+                                </div>
+                                <div class="free-side">
+                                <h4 class="oral-uv">Flexible Appointments</h4>
+                                <p class="clinic">Morning, evening and slots</p>
+                                </div>
+                             </div>
+                            </div>
+                            <div class="oral-tx">
+                             <div class="hx">
+                                <div class="fles-up">
+                                <i class="fa-solid fa-share"></i>
+                                </div>
+                                <div class="free-side">
+                                <h4 class="oral-uv">Insurance Friendly</h4>
+                                <p class="clinic">We accept major insurance plans</p>
+                                </div>
+                             </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="quick-link">
+                        <div class="blog-categiry">
+                            <div class="tryal-uper">
+                                <h4 class="tryal-h4">What to Expect?</h4>
+                            </div>
+                            <div class="oral-tx">
+                             <div class="hx">
+                                <div class="fles-up">
+                                <i class="fa-brands fa-dropbox"></i>
+                                </div>
+                                <div class="free-side">
+                                <h4 class="oral-uv">Easy Booking</h4>
+                                <p class="clinic">Schedule online in just a few minutes.</p>
+                                </div>
+                             </div>
+                            </div>
+                            <div class="oral-tx">
+                             <div class="hx">
+                                <div class="fles-up">
+                                <i class="fa-solid fa-share"></i>
+                                </div>
+                                <div class="free-side">
+                                <h4 class="oral-uv">Confirmation</h4>
+                                <p class="clinic">Receive a confirmation via email or SMS.</p>
+                                </div>
+                             </div>
+                            </div>
+                            <div class="oral-tx">
+                             <div class="hx">
+                                <div class="fles-up">
+                                <i class="fa-solid fa-folder-open"></i>
+                                </div>
+                                <div class="free-side">
+                                <h4 class="oral-uv">Visit Our Clinic</h4>
+                                <p class="clinic">Get professional and personalized care.</p>
+                                </div>
+                             </div>
+                            </div>
+                            <div class="oral-tx">
+                             <div class="hx">
+                                <div class="fles-up">
+                                <i class="fa-solid fa-circle-half-stroke"></i>
+                                </div>
+                                <div class="free-side">
+                                <h4 class="oral-uv">Follow Up</h4>
+                                <p class="clinic">We'll take care of your continued health.</p>
+                                </div>
+                             </div>
+                            </div>
+                        </div>
+                    </div>
+               </div>
+           </div>
+       </div>
+       </section>
+
+
+<!-- =========================================
+    DENTACARE FOOTER SECTION
+========================================= -->
+        <footer class="gl-footer-section">
+            <div class="container-fluid px-4 px-lg-5">
+                <!-- Main Footer Grid Row -->
+                <div class="row g-5 justify-content-between pb-5 border-bottom border-secondary border-opacity-25">
+                    <!-- Column 1: Brand Info & Socials -->
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="gl-footer-col">
+                            <div class="gl-logo mb-3">
+                                <a href="#">
+                                    <img src="assets/img/logo-news.png" alt="logo-news" width="100%">
+                                </a>
+                            </div>
+                            <p class="gl-footer-desc">
+                                Your trusted partner for advanced dental care. We are committed to helping you achieve a healthy, beautiful smile for life.
+                            </p>
+                            <div class="gl-footer-socials">
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-facebook-f" style="color: white;"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-instagram" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-pinterest" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-youtube" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-linkedin-in" style="color: white"></i
+                                ></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Quick Links -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Quick Links</h4>
+                            <ul class="gl-footer-links">
+                                <li>
+                                    <a href="index.html"><span><i class="fa-solid fa-angle-right"></i></span> Home</a>
+                                </li>
+                                <li>
+                                    <a href="about.html"><span><i class="fa-solid fa-angle-right"></i></span> About Us</a>
+                                </li>
+                                <li>
+                                    <a href="services.html"><span><i class="fa-solid fa-angle-right"></i></span> Our Services</a>
+                                </li>
+                                <li>
+                                    <a href="our-team.html"><span><i class="fa-solid fa-angle-right"></i></span> Our Team</a>
+                                </li>
+                                <li>
+                                    <a href="blog.html"><span><i class="fa-solid fa-angle-right"></i></span> Blog</a>
+                                </li>
+                                <li>
+                                    <a href="contact.html"><span><i class="fa-solid fa-angle-right"></i></span> Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Our Services -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Our Services</h4>
+                            <ul class="gl-footer-links">
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> General Dentistry</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Cosmetic Dentistry</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Teeth Whitening</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Dental Implants</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Orthodontics</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Pediatric Dentistry</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Opening Hours -->
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Contact Us</h4>
+                            <ul class="gl-footer-contact">
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-location-dot" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>123 Dental Street,<br> New York, NY 10001, USA</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-phone" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>+1 234 567 890</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-envelope" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>info@dentacare.com</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-regular fa-alarm-clock" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span class="sp">Mon – Sat: 9:00 AM – 7:00 PM <br> Sunday: 10:00 AM – 5:00 PM</span>
+                                </li>
+                            </ul>    
+                        </div>
+                    </div>
+
+                    <!-- Column 5: Contact Us -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Subscribe Newsletter</h4>
+                            <p class="gl-footer-heading-test">Get dental tips and exclusive offers directly to your inbox.</p>
+                            <form class="sp-footer-news-form" onsubmit="event.preventDefault();">
+                                <input type="email" class="sp-foot-news-input" placeholder="Your email address">
+                                <a href="#"><button type="submit" class="sp-foot-news-btn"><i class="fa-solid fa-arrow-right"></i></button></a>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Copyright & Legal Links Row -->
+                <div class="row align-items-center justify-content-between pt-4 pb-2">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        <p class="gl-copyright-text mb-0">
+                            &copy; 2026 Glamora Salon &amp; Barber. All rights reserved.
+                        </p>
+                    </div>
+                    <div
+                        class="col-md-6 text-center text-md-end d-flex align-items-center justify-content-center justify-content-md-end gap-3 flex-wrap"
+                    >
+                        <div class="gl-legal-links">
+                            <a href="privacy-policy.html">Privacy Policy</a>
+                            <span>|</span>
+                            <a href="terms-&-conditions.html">Terms &amp; Conditions</a>
+                            <span>|</span>
+                            <a href="cookie-policy.html">Cookie Policy</a>
+                        </div>
+                        <!-- Scroll to Top Button -->
+                        <a
+                            href="#"
+                            class="gl-scroll-top-btn"
+                            onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+                            &uarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </body>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+</html>

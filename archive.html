@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Archive</title>
+
+        <!-- Bootstrap -->
+        <link rel="stylesheet" href="assets/css/style.css"/>
+        <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="assets/css/all.min.css">
+    </head>
+
+    <body>
+<!-- =========================================
+    DENTACARE HEADER SECTION
+========================================= -->
+        <!-- =========================================
+    DENTACARE HEADER WITH MOBILE TOGGLE
+========================================= -->
+        <header class="gt-header">
+            <div class="container-fluid px-4 px-lg-5">
+                <div class="row align-items-center justify-content-between">
+                    <!-- Logo -->
+                    <div class="col-lg-2 col-md-3 col-6">
+                        <div class="gt-logo">
+                            <a href="index.html"> <img src="assets/img/logo-new.png" alt="Logo" width="100%"> </a>
+                        </div>
+                    </div>
+                    <!-- ================= DESKTOP NAVIGATION ================= -->
+                    <div class="col-lg-6 d-none d-lg-block">
+                        <nav class="gt-nav">
+                            <a href="index.html" class="active">Home</a>
+                            <a href="about.html">About</a>
+                            <!-- SERVICES DROPDOWN -->
+                            <div class="gl-dropdown">
+                                <a href="services.html" class="gt-dropdown-toggle">
+                                    Services <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="service-detail.html">General Dentistry</a>
+                                    <a href="service-detail.html">Cosmetic Dentistry</a>
+                                    <a href="service-detail.html">Teeth Whitening</a>
+                                    <a href="service-detail.html">Dental Implants</a>
+                                    <a href="service-detail.html">Orthodontics</a>
+                                    <a href="service-detail.html">Pediatric Dentistry</a>
+                                    <a href="service-detail.html">Emergency Dental Care</a>
+                                    <a href="service-detail.html">Oral Surgery</a>
+                                </div>
+                            </div>
+                            <!-- OUR TEAM DROPDOWN -->
+                            <div class="gl-dropdown">
+                                <a href="our-team.html" class="gl-dropdown-toggle">
+                                    Our Team <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="team-details.html">Team Details </a>
+                                </div>
+                            </div>
+                            <a href="pricing.html">Pricing</a>
+                
+                            <div class="gl-dropdown">
+                                <a href="blog.html" class="gl-dropdown-toggle">
+                                    Blog <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <div class="gl-dropdown-menu">
+                                    <a href="blog-details.html">Blog Details</a>
+                                </div>
+                            </div>
+                            <a href="contact.html">Contact</a>
+                        </nav>
+                    </div>
+                    <!-- ================= RIGHT ACTIONS ================= -->
+                    <div class="col-lg-4 col-md-9 col-6 d-flex align-items-center justify-content-end gap-3">
+                        <!-- contact Button -->
+                        <div class="gl-header-btn-wrap d-none d-md-block">
+                            <a href="booking.html" class="gl-call-btn">
+                              <i class="fa-solid fa-phone"></i>  +1 123 456 789
+                            </a>
+                        </div>
+                        <!-- Appointment Button -->
+                        <div class="gl-header-btn-wrap d-none d-md-block">
+                            <a href="booking.html" class="gl-appointment-btn">
+                                Book Appointment <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                        <!-- Mobile Toggle -->
+                        <button
+                            class="gl-mobile-toggler d-lg-none"
+                            type="button"
+                            data-bs-toggle="offcanvas"
+                            data-bs-target="#glMobileMenu"
+                            aria-controls="glMobileMenu"
+                            aria-label="Toggle navigation"
+                        >
+                            <span></span> <span></span> <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+<!-- ========================================================= -->
+<!-- ================= MOBILE OFFCANVAS MENU ================= -->
+<!-- ========================================================= -->
+        <div class="offcanvas offcanvas-end gl-mobile-menu"
+            tabindex="-1"
+            id="glMobileMenu"
+            aria-labelledby="glMobileMenuLabel">
+            <!-- Mobile Menu Header -->
+            <div class="offcanvas-header">
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <!-- Mobile Menu Body -->
+            <div class="offcanvas-body">
+                <nav class="gl-mobile-nav">
+                    <a href="index.html" class="active"> Home </a>
+                    <a href="about.html"> About </a>
+                    <!-- ================= MOBILE SERVICES ================= -->
+                    <div class="gl-mobile-dropdown">
+                        <a href="services.html" class="gl-mobile-dropdown-toggle">
+                            Services <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="service-detail.html">Hair Cut & Styling</a>
+                            <a href="service-detail.html">Hair Coloring</a>
+                            <a href="service-detail.html">Men's Grooming</a>
+                            <a href="service-detail.html">Facial & Skincare</a>
+                            <a href="service-detail.html">Nail Care</a>
+                            <a href="service-detail.html">Beard Care</a>
+                            <a href="service-detail.html">Spa & Massage</a>
+                            <a href="service-detail.html">Bridal Makeup</a>
+                        </div>
+                    </div>
+                    <!-- ================= MOBILE OUR TEAM ================= -->
+                    <div class="gl-mobile-dropdown">
+                        <a href="our-team.html" class="gl-mobile-dropdown-toggle">
+                            Our Team <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="team-details.html">Team Details</a>
+                        </div>
+                    </div>
+                    <a href="pricing.html"> Pricing </a>
+                    <div class="gl-mobile-dropdown">
+                        <a href="blog.html" class="gl-mobile-dropdown-toggle">
+                            Blog <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <div class="gl-mobile-dropdown-menu">
+                            <a href="blog-details.html">Blog Details</a>
+                        </div>
+                    </div>
+                    <a href="contact.html"> Contact </a>
+                </nav>
+                <!-- Mobile Appointment -->
+                <div class="gl-mobile-appointment">
+                    <a href="booking.html" class="gl-appointment-btn">
+                        Book Appointment <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+<!-- =========================================
+    DENTACARE HERO SECTION
+========================================= -->
+       <section class="archive-hero-section">
+           <div class="container">
+               <div class="row">
+                   <div class="col-lg-5">
+                       <div class="archive-text">
+                           <span class="archive-section-tag">OUR BLOG</span>
+                           <h1 class="pr-target">Blog<span class="price-st"> Archive</span></h1>
+                           <p class="blog-target">Explore our latest articles, tips and insights on dental care, oral health and healthy living.</p>
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </section>
+
+
+
+       <section class="half-hero-section">
+           <div class="container">
+               <div class="row">
+                   <div class="col-lg-3">
+                       <div class="archive-exportation">
+                           <div class="search-ex">
+                               <nav class="navbar navbar-light">
+                                  <div class="container-fluid">
+                                    <form class="d-flex">
+                                      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                                      <button class="btn btn-outline-success" type="submit">Search</button>
+                                    </form>
+                                  </div>
+                                </nav>
+                           </div>
+                           <div class="expand-hx">
+                                <div class="arc-categiry">
+                                    <div class="tryal-uper">
+                                        <h4 class="ex-scput-h4">Blog Categories</h4>
+                                    </div>
+                                    <div class="oral-tx">
+                                        <div class="hx">
+                                        <i class="fa-solid fa-shuffle"></i>
+                                        <h4 class="oral-h">Teeth Whitening (4)</h4>
+                                    </div>
+                                    </div>
+                                    <div class="oral-tx">
+                                        <div class="hx">
+                                        <i class="fa-solid fa-tooth"></i>
+                                        <h4 class="oral-h">Dental Implants (4)</h4>
+                                    </div>
+                                    </div>
+                                    <div class="oral-tx">
+                                        <div class="hx">
+                                        <i class="fa-solid fa-hand-point-right"></i>
+                                        <h4 class="oral-h">Orthodontics (4)</h4>
+                                    </div>
+                                    </div>
+                                    <div class="oral-tx">
+                                        <div class="hx">
+                                        <i class="fa-solid fa-minimize"></i>
+                                        <h4 class="oral-h">Pediatric Dentistry (3)</h4>
+                                    </div>
+                                    </div>
+                                    <div class="oral-tx">
+                                        <div class="hx">
+                                        <i class="fa-brands fa-squarespace"></i>
+                                        <h4 class="oral-h">Cosmetic Dentistry (3)</h4>
+                                    </div>
+                                    </div>
+                                    <div class="oral-tx">
+                                        <div class="hx">
+                                        <i class="fa-solid fa-briefcase"></i>
+                                        <h4 class="oral-h">Dental Tips (3)</h4>
+                                    </div>
+                                    </div>
+                                </div>
+                           </div>
+                           <div class="start-form-end">
+                               <div class="arc-post">
+                                    <div class="tryal-uper">
+                                        <h4 class="arctm-h4">Recent Posts</h4>
+                                    </div>
+                                    <div class="recent-pd">
+                                        <div class="archive-image">
+                                            <img src="assets/img/spider (1).png" alt="Scout">
+                                        </div>
+                                        <div class="idoa">
+                                            <h4 class="idoa-arc-h4">10 Proven Tips for Healthy Teeth and Gums</h4>
+                                            <p class="ido-arc-p">Oct 5, 2026</p>
+                                        </div>                                
+                                    </div>
+                                    <div class="recent-pd">
+                                        <div class="archive-image">
+                                            <img src="assets/img/spider (2).png" alt="Scout">
+                                        </div>
+                                        <div class="idoa">
+                                            <h4 class="idoa-arc-h4">Professional Teeth Whitening: Expect</h4>
+                                            <p class="ido-arc-p">Oct 2, 2026</p>
+                                        </div>                                
+                                    </div>
+                                    <div class="recent-pd">
+                                        <div class="archive-image">
+                                            <img src="assets/img/spider (3).png" alt="Scout">
+                                        </div>
+                                        <div class="idoa">
+                                            <h4 class="idoa-arc-h4">Are Dental Implants Right for You?</h4>
+                                            <p class="ido-arc-p">Sep 28, 2026</p>
+                                        </div>                                
+                                    </div>
+                                </div>
+                           </div>
+                       </div>
+                   </div>
+                   <div class="col-lg-9">
+                       <div class="archive-impliment">
+                           <div class="tips-main-head">
+                                <div class="iso-tip">
+                                    <img src="assets/img/tips-img (1).png" alt="Scout">
+                                    <h4 class="iso-h4">Pediatric Dentistry</h4>
+                                </div>
+                                <div class="pro-tips">
+                                    <h4 class="tips-h4">Dental Care Tips for Kids</h4>
+                                    <p class="tips-p">Fun and effective ways to keep your child's teeth healthy and cavity-free.</p>
+                                    <div class="seat">
+                                        <span class="st-card"><i class="fa-solid fa-calendar-days"></i>Oct 5, 2026</span>
+                                    </div>
+                                    <div class="le-n">
+                                    <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                                </div>
+                            </div>
+                            <div class="tips-main-head">
+                                <div class="iso-tip">
+                                    <img src="assets/img/tips-img (2).png" alt="Scout">
+                                    <h4 class="iso-h4">Pediatric Dentistry</h4>
+                                </div>
+                                <div class="pro-tips">
+                                    <h4 class="tips-h4">Dental Care Tips for Kids</h4>
+                                    <p class="tips-p">Fun and effective ways to keep your child's teeth healthy and cavity-free.</p>
+                                    <div class="seat">
+                                        <span class="st-card"><i class="fa-solid fa-calendar-days"></i>Oct 5, 2026</span>
+                                    </div>
+                                    <div class="le-n">
+                                    <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                                </div>
+                            </div>
+                            <div class="tips-main-head">
+                                <div class="iso-tip">
+                                    <img src="assets/img/tips-img (3).png" alt="Scout">
+                                    <h4 class="iso-h4">Pediatric Dentistry</h4>
+                                </div>
+                                <div class="pro-tips">
+                                    <h4 class="tips-h4">Dental Care Tips for Kids</h4>
+                                    <p class="tips-p">Fun and effective ways to keep your child's teeth healthy and cavity-free.</p>
+                                    <div class="seat">
+                                        <span class="st-card"><i class="fa-solid fa-calendar-days"></i>Oct 5, 2026</span>
+                                    </div>
+                                    <div class="le-n">
+                                    <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                                </div>
+                            </div>
+                       </div>
+                       <div class="archive-impliment">
+                           <div class="tips-main-head">
+                                <div class="iso-tip">
+                                    <img src="assets/img/tips-img (4).png" alt="Scout">
+                                    <h4 class="iso-h4">Pediatric Dentistry</h4>
+                                </div>
+                                <div class="pro-tips">
+                                    <h4 class="tips-h4">Dental Care Tips for Kids</h4>
+                                    <p class="tips-p">Fun and effective ways to keep your child's teeth healthy and cavity-free.</p>
+                                    <div class="seat">
+                                        <span class="st-card"><i class="fa-solid fa-calendar-days"></i>Oct 5, 2026</span>
+                                    </div>
+                                    <div class="le-n">
+                                    <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                                </div>
+                            </div>
+                            <div class="tips-main-head">
+                                <div class="iso-tip">
+                                    <img src="assets/img/tips-img (5).png" alt="Scout">
+                                    <h4 class="iso-h4">Pediatric Dentistry</h4>
+                                </div>
+                                <div class="pro-tips">
+                                    <h4 class="tips-h4">Dental Care Tips for Kids</h4>
+                                    <p class="tips-p">Fun and effective ways to keep your child's teeth healthy and cavity-free.</p>
+                                    <div class="seat">
+                                        <span class="st-card"><i class="fa-solid fa-calendar-days"></i>Oct 5, 2026</span>
+                                    </div>
+                                    <div class="le-n">
+                                    <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                                </div>
+                            </div>
+                            <div class="tips-main-head">
+                                <div class="iso-tip">
+                                    <img src="assets/img/tips-img (6).png" alt="Scout">
+                                    <h4 class="iso-h4">Pediatric Dentistry</h4>
+                                </div>
+                                <div class="pro-tips">
+                                    <h4 class="tips-h4">Dental Care Tips for Kids</h4>
+                                    <p class="tips-p">Fun and effective ways to keep your child's teeth healthy and cavity-free.</p>
+                                    <div class="seat">
+                                        <span class="st-card"><i class="fa-solid fa-calendar-days"></i>Oct 5, 2026</span>
+                                    </div>
+                                    <div class="le-n">
+                                    <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                                </div>
+                            </div>
+                       </div>
+                       <div class="pagination">
+                            <a href="#" class="page-btn arrow-btn" aria-label="Previous page">
+                                &larr;
+                            </a>
+
+                            <a href="#" class="page-btn active">1</a>
+
+                            <a href="#" class="page-btn">2</a>
+
+                            <a href="#" class="page-btn">3</a>
+
+                            <a href="#" class="page-btn arrow-btn" aria-label="Next page">
+                                &rarr;
+                            </a>
+                        </div>
+                   </div>
+               </div>
+           </div>
+       </section>
+
+
+       <section class="section-flow">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="flow-sdt">
+                        <div class="flow-icon">
+                            <i class="fa-regular fa-calendar-days"></i>
+                        </div>
+                        <div class="flow-text">
+                        <h2 class="flow-h2-text">Ready For A Healthier, Brighter Smile?</h2>
+                        <p class="flow-p-text">Book your appointment today and take the first step towards a healthier smile.</p>
+                    </div>
+                </div>
+                    </div>
+                    <div class="col-lg-4 flow">
+                    <div class="flow-btn align-items-center">
+                        <a href="booking.html" class="gl-flow-btn">
+                                Book Appointment <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- =========================================
+    DENTACARE FOOTER SECTION
+========================================= -->
+        <footer class="gl-footer-section">
+            <div class="container-fluid px-4 px-lg-5">
+                <!-- Main Footer Grid Row -->
+                <div class="row g-5 justify-content-between pb-5 border-bottom border-secondary border-opacity-25">
+                    <!-- Column 1: Brand Info & Socials -->
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="gl-footer-col">
+                            <div class="gl-logo mb-3">
+                                <a href="#">
+                                    <img src="assets/img/logo-news.png" alt="logo-news" width="100%">
+                                </a>
+                            </div>
+                            <p class="gl-footer-desc">
+                                Your trusted partner for advanced dental care. We are committed to helping you achieve a healthy, beautiful smile for life.
+                            </p>
+                            <div class="gl-footer-socials">
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-facebook-f" style="color: white;"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-instagram" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-pinterest" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-youtube" style="color: white"></i
+                                ></a>
+                                <a href="#" class="gl-footer-soc-icon"
+                                    ><i class="fa-brands fa-linkedin-in" style="color: white"></i
+                                ></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Quick Links -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Quick Links</h4>
+                            <ul class="gl-footer-links">
+                                <li>
+                                    <a href="index.html"><span><i class="fa-solid fa-angle-right"></i></span> Home</a>
+                                </li>
+                                <li>
+                                    <a href="about.html"><span><i class="fa-solid fa-angle-right"></i></span> About Us</a>
+                                </li>
+                                <li>
+                                    <a href="services.html"><span><i class="fa-solid fa-angle-right"></i></span> Our Services</a>
+                                </li>
+                                <li>
+                                    <a href="our-team.html"><span><i class="fa-solid fa-angle-right"></i></span> Our Team</a>
+                                </li>
+                                <li>
+                                    <a href="blog.html"><span><i class="fa-solid fa-angle-right"></i></span> Blog</a>
+                                </li>
+                                <li>
+                                    <a href="contact.html"><span><i class="fa-solid fa-angle-right"></i></span> Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Our Services -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Our Services</h4>
+                            <ul class="gl-footer-links">
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> General Dentistry</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Cosmetic Dentistry</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Teeth Whitening</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Dental Implants</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Orthodontics</a>
+                                </li>
+                                <li>
+                                    <a href="service-detail.html"><span><i class="fa-solid fa-angle-right"></i></span> Pediatric Dentistry</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Opening Hours -->
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Contact Us</h4>
+                            <ul class="gl-footer-contact">
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-location-dot" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>123 Dental Street,<br> New York, NY 10001, USA</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-phone" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>+1 234 567 890</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-solid fa-envelope" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span>info@dentacare.com</span>
+                                </li>
+                                <li>
+                                    <span class="gl-con-icon"><i class="fa-regular fa-alarm-clock" style="color: rgb(255, 255, 255);"></i></span>
+                                    <span class="sp">Mon – Sat: 9:00 AM – 7:00 PM <br> Sunday: 10:00 AM – 5:00 PM</span>
+                                </li>
+                            </ul>    
+                        </div>
+                    </div>
+
+                    <!-- Column 5: Contact Us -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <div class="gl-footer-col">
+                            <h4 class="gl-footer-heading">Subscribe Newsletter</h4>
+                            <p class="gl-footer-heading-test">Get dental tips and exclusive offers directly to your inbox.</p>
+                            <form class="sp-footer-news-form" onsubmit="event.preventDefault();">
+                                <input type="email" class="sp-foot-news-input" placeholder="Your email address">
+                                <a href="#"><button type="submit" class="sp-foot-news-btn"><i class="fa-solid fa-arrow-right"></i></button></a>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Copyright & Legal Links Row -->
+                <div class="row align-items-center justify-content-between pt-4 pb-2">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        <p class="gl-copyright-text mb-0">
+                            &copy; 2026 Glamora Salon &amp; Barber. All rights reserved.
+                        </p>
+                    </div>
+                    <div
+                        class="col-md-6 text-center text-md-end d-flex align-items-center justify-content-center justify-content-md-end gap-3 flex-wrap"
+                    >
+                        <div class="gl-legal-links">
+                            <a href="privacy-policy.html">Privacy Policy</a>
+                            <span>|</span>
+                            <a href="terms-&-conditions.html">Terms &amp; Conditions</a>
+                            <span>|</span>
+                            <a href="cookie-policy.html">Cookie Policy</a>
+                        </div>
+                        <!-- Scroll to Top Button -->
+                        <a
+                            href="#"
+                            class="gl-scroll-top-btn"
+                            onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;"
+                        >
+                            &uarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </body>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+</html>
